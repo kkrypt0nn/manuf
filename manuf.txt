@@ -18813,6 +18813,8 @@
 0C:45:C6		IEEE Registration Authority
 0C:45:C6:10:00:00/28	Tianjin Umore Technology Co.，Ltd.
 0C:45:C6:40:00:00/28	Nokia
+0C:45:C6:B0:00:00/28	Hefei BOE Vision-electronic Technology Co.,Ltd.
+0C:45:C6:D0:00:00/28	Shenzhen Jingheng Digital Technology Co., Ltd.
 0C:46:9D		MS Sedco
 0C:47:3D		Hitron Technologies. Inc
 0C:47:A9		IEEE Registration Authority
@@ -20856,6 +20858,7 @@
 1A:75:FB		Autosar
 1A:90:21		Physical Security Interoperability Alliance
 1A:AF:53		JSC Megapolis-telecom region
+1A:B8:C1		Xvisio Technology（Shanghai）Co.,Ltd.
 1A:BB:FB		UHD Alliance
 1C:00:42		NARI Technology Co., Ltd.
 1C:01:2D		Ficer Technology
@@ -27621,6 +27624,7 @@
 48:65:EE:E0:00:00/28	Cnu
 48:68:34		Silicon Motion, Inc.
 48:68:4A		Intel Corporate
+48:68:C6		NXP Semiconductors Germany GmbH
 48:6B:2C		Bbk Educational Electronics Corp.,Ltd.
 48:6B:91		Fleetwood Group Inc.
 48:6D:BB		Vestel Elektronik San ve Tic. A.S.
@@ -32869,6 +32873,7 @@
 70:3A:CB		Google, Inc.
 70:3A:D8		Shenzhen Afoundry Electronic Co., Ltd
 70:3C:03		RadiAnt Co.,Ltd
+70:3C:07		Dongguan Huayin Electronic Technology Co., Ltd.
 70:3C:39		SEAWING Kft
 70:3C:69		Apple, Inc.
 70:3D:15		Hangzhou H3C Technologies Co., Limited
@@ -41700,6 +41705,7 @@
 8C:1F:64:44:20:00/36	Potter Electric Signal Co. LLC
 8C:1F:64:44:40:00/36	Contrive Srl
 8C:1F:64:44:50:00/36	Figment Design Laboratories
+8C:1F:64:44:60:00/36	Hubbell Power Systems
 8C:1F:64:44:70:00/36	Marvaus Technologies Private Limited
 8C:1F:64:44:80:00/36	Förster-Technik GmbH
 8C:1F:64:44:A0:00/36	Onbitel
@@ -43509,6 +43515,7 @@
 8C:1F:64:DD:70:00/36	KST technology
 8C:1F:64:DD:90:00/36	Abbott Diagnostics Technologies AS
 8C:1F:64:DD:B0:00/36	Efficient Residential Heating GmbH
+8C:1F:64:DD:C0:00/36	Mect Srl
 8C:1F:64:DD:D0:00/36	Irmos Technologies AG
 8C:1F:64:DD:E0:00/36	Jemac Sweden AB
 8C:1F:64:DE:00:00/36	BorgWarner Engineering Services AG
@@ -47046,6 +47053,7 @@ A0:C5:F2:B0:00:00/28	Oray.com co., LTD.
 A0:C5:F2:C0:00:00/28	Glooko inc
 A0:C5:F2:D0:00:00/28	UnaliWear, Inc.
 A0:C5:F2:E0:00:00/28	Synapsys Solutions Ltd.
+A0:C6:8F		Extreme Networks, Inc.
 A0:C6:A5		Lierda Science & Technology Group Co., Ltd
 A0:C6:EC		ShenZhen ANYK Technology Co.,LTD
 A0:C7:73		Chipsea Technologies (Shenzhen) Corp.
@@ -51851,6 +51859,7 @@ C8:02:58		ITW GSE ApS
 C8:02:8F		Nova Electronics (Shanghai) Co., Ltd.
 C8:02:A6		Beijing Newmine Technology
 C8:03:F5		Ruckus Wireless
+C8:04:0C		Extreme Networks, Inc.
 C8:05:9E		Hefei Symboltek Co.,Ltd
 C8:05:A4		Motorola(Wuhan) Mobility Technologies Communication Co.,Ltd
 C8:07:18		TDSi
@@ -56564,6 +56573,7 @@ E8:EE:CC		Fantasia Trading LLC
 E8:EF:05		Mind Tech International Limited
 E8:EF:22		Siemens Numerical Control Ltd., Nanjing
 E8:EF:89		OPMEX Tech.
+E8:F0:43		Coosea Group (Hk) Company Limited
 E8:F0:85		Huawei Technologies Co.,Ltd
 E8:F0:94		GD Midea Air-Conditioning Equipment Co.,Ltd.
 E8:F0:A4		Antonios A. Chariton
