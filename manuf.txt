@@ -18812,6 +18812,7 @@
 0C:45:BA		Huawei Technologies Co.,Ltd
 0C:45:C6		IEEE Registration Authority
 0C:45:C6:10:00:00/28	Tianjin Umore Technology Co.，Ltd.
+0C:45:C6:30:00:00/28	Zeindia Tech Pvt Ltd
 0C:45:C6:40:00:00/28	Nokia
 0C:45:C6:B0:00:00/28	Hefei BOE Vision-electronic Technology Co.,Ltd.
 0C:45:C6:D0:00:00/28	Shenzhen Jingheng Digital Technology Co., Ltd.
@@ -42842,6 +42843,7 @@
 8C:1F:64:A5:00:00/36	Simply Embededded Inc
 8C:1F:64:A5:10:00/36	Babtel
 8C:1F:64:A5:20:00/36	Tiama
+8C:1F:64:A5:30:00/36	ON LX Limited
 8C:1F:64:A5:60:00/36	Flextronics International Kft
 8C:1F:64:A5:70:00/36	EkspertStroyProekt
 8C:1F:64:A5:A0:00/36	UniPOS EOOD
@@ -43011,6 +43013,7 @@
 8C:1F:64:B3:50:00/36	RADA Electronics Industries Ltd.
 8C:1F:64:B3:60:00/36	Pneumax Spa
 8C:1F:64:B3:70:00/36	Flextronics International Kft
+8C:1F:64:B3:80:00/36	Foshan Xizhaode Technology Co., Ltd.
 8C:1F:64:B3:A0:00/36	dream DNS
 8C:1F:64:B3:B0:00/36	Sicon srl
 8C:1F:64:B3:C0:00/36	Safepro AI Video Research Labs Pvt Ltd
@@ -43330,6 +43333,7 @@
 8C:1F:64:CD:A0:00/36	SPX Flow Technology BV
 8C:1F:64:CD:B0:00/36	European Telecommunication International Kft
 8C:1F:64:CD:D0:00/36	The Signalling Company
+8C:1F:64:CD:E0:00/36	Tfe
 8C:1F:64:CD:F0:00/36	Canway Technology GmbH
 8C:1F:64:CE:00:00/36	Potter Electric Signal Co. LLC
 8C:1F:64:CE:20:00/36	Kova, Corp.
@@ -48504,6 +48508,7 @@ AC:9A:3F		Texas Instruments
 AC:9A:96		Maxlinear, Inc
 AC:9B:0A		Sony Corporation
 AC:9B:84		Smak Tecnologia e Automacao
+AC:9B:BC		Dongguan Edifier Esports Technology Co.,Ltd.
 AC:9C:E4		Alcatel-Lucent Shanghai Bell Co., Ltd
 AC:9E:17		ASUSTek COMPUTER INC.
 AC:9F:C3		Ring LLC
@@ -53464,6 +53469,7 @@ D0:AA:5F:D0:00:00/28	Level Up Holding Co., Inc.
 D0:AA:5F:E0:00:00/28	MBX International Ltd.
 D0:AB:4A		Telink Micro LLC
 D0:AB:D5		Intel Corporate
+D0:AB:DD		ProMik GmbH
 D0:AD:08		HP Inc.
 D0:AE:05		Xiaomi Communications Co Ltd
 D0:AE:EC		Alpha Networks Inc.
@@ -54359,6 +54365,7 @@ D8:5B:22		Shenzhen Hohunet Technology Co., Ltd
 D8:5B:27		WNC Corporation
 D8:5B:2A		Samsung Electronics Co.,Ltd
 D8:5C:11		Optiview USA
+D8:5C:FE		Hewlett Packard Enterprise
 D8:5D:4C		Tp-Link Technologies Co.,Ltd.
 D8:5D:84		CAx soft GmbH
 D8:5D:E2		Hon Hai Precision Ind. Co.,Ltd.
