@@ -18814,6 +18814,7 @@
 0C:45:C6:10:00:00/28	Tianjin Umore Technology Co.，Ltd.
 0C:45:C6:30:00:00/28	Zeindia Tech Pvt Ltd
 0C:45:C6:40:00:00/28	Nokia
+0C:45:C6:70:00:00/28	Ipmatika-Kazakhstan LLP
 0C:45:C6:90:00:00/28	Freckle Technologies, Inc
 0C:45:C6:B0:00:00/28	Hefei BOE Vision-electronic Technology Co.,Ltd.
 0C:45:C6:D0:00:00/28	Shenzhen Jingheng Digital Technology Co., Ltd.
@@ -21431,6 +21432,7 @@
 1C:F0:3E		Wearhaus Inc.
 1C:F0:61		SCAPS GmbH
 1C:F2:9A		Google, Inc.
+1C:F3:A3		TP-Link Systems Inc.
 1C:F4:2B		Huawei Device Co., Ltd.
 1C:F4:3F		Arcadyan Corporation
 1C:F4:CA		Private
@@ -21984,6 +21986,7 @@
 24:0D:65		Shenzhen Vsun Communication Technology Co., Ltd.
 24:0D:6C		Smnd
 24:0D:C2		TCT mobile ltd
+24:0E:1F		Qingdao Hisense Mobile Communication Technology Co.,Ltd
 24:0F:5E		Shenzhen z-router Technology Co., Ltd
 24:0F:9B		Hangzhou Hikvision Digital Technology Co.,Ltd.
 24:10:64		Shenzhen Ecsino Tecnical Co. Ltd
@@ -24555,6 +24558,7 @@
 34:BB:26		Motorola Mobility LLC, a Lenovo Company
 34:BC:5E		eero inc.
 34:BC:A6		Beijing Ding Qing Technology, Ltd.
+34:BC:C3		TP-Link Systems Inc.
 34:BD:20		Hangzhou Hikrobot Technology Co., Ltd.
 34:BD:C8		Cisco Systems, Inc
 34:BD:F9		Shanghai WDK Industrial Co.,Ltd.
@@ -25902,6 +25906,7 @@
 40:06:D5		Cisco Systems, Inc
 40:07:C0		Railtec Systems GmbH
 40:08:77		Xiaomi Communications Co Ltd
+40:09:0C		Huawei Device Co., Ltd.
 40:09:99		Cisco Systems, Inc
 40:0A:E7		BSH Hausgeräte GmbH
 40:0D:10		Commscope
@@ -29167,6 +29172,7 @@
 54:0B:B6		Variscite LTD
 54:0D:F9		Huawei Device Co., Ltd.
 54:0E:2D		vivo Mobile Communication Co., Ltd.
+54:0E:30		Huawei Device Co., Ltd.
 54:0E:58		Guangdong Oppo Mobile Telecommunications Corp.,Ltd
 54:0F:2C		Arista Networks
 54:0F:57		Silicon Laboratories
@@ -29194,6 +29200,7 @@
 54:16:A5		Espressif Systems (Singapore) Pte. Ltd
 54:19:C8		vivo Mobile Communication Co., Ltd.
 54:1B:5D		Techno-Innov
+54:1B:E6		AltoBeam Inc.
 54:1D:61		YEESTOR Microelectronics Co., Ltd
 54:1D:FB		Freestyle Energy Ltd
 54:1E:56		Juniper Networks
@@ -29506,6 +29513,7 @@
 54:C0:78		Infinix mobility limited
 54:C1:D3		Guangzhou TR Intelligent Manufacturing Technology Co., Ltd
 54:C2:50		Iskratel d.o.o.
+54:C2:7D		Shenzhen Skyworth Digital  Technology  CO., Ltd
 54:C3:3E		Ciena Corporation
 54:C4:15		Hangzhou Hikvision Digital Technology Co.,Ltd.
 54:C4:5B		Arcadyan Corporation
@@ -29569,6 +29577,7 @@
 54:E7:D5		Sun Cupid Technology (HK) LTD
 54:EA:A8		Apple, Inc.
 54:EA:E1		Honor Device Co., Ltd.
+54:EB:06		TP-Link Systems Inc.
 54:EB:E9		Apple, Inc.
 54:EC:2F		Ruckus Wireless
 54:EC:B0		Sercomm France Sarl
@@ -29721,6 +29730,7 @@
 58:36:53		Apple, Inc.
 58:36:DE		HZC Skyverse(Chongqing)Microelectronics Co., Ltd
 58:38:79		Ricoh Company, Ltd.
+58:38:DC		Shen Zhen Tenda Technology Co.,Ltd
 58:3B:C2		Silicon Laboratories
 58:3B:D9		Fiberhome Telecommunication Technologies Co.,LTD
 58:3C:C6		Omneality Ltd.
@@ -29784,6 +29794,7 @@
 58:50:ED		Hangzhou Hikvision Digital Technology Co.,Ltd.
 58:51:A3		Apple, Inc.
 58:52:8A		Mitsubishi Electric Corporation
+58:53:27		Edgecore Americas Networking Corporation
 58:53:C0		Beijing Guang Runtong Technology Development Company co.,Ltd
 58:55:95		Apple, Inc.
 58:55:CA		Apple, Inc.
@@ -31932,6 +31943,7 @@
 68:76:27		Zhuhai Dingzhi Electronic Technology Co., Ltd
 68:76:4F		Sony Corporation
 68:77:24		Tp-Link Technologies Co.,Ltd.
+68:77:46		Hanshow Technology Co.,Ltd.
 68:77:DA		zte corporation
 68:78:48		Westunitis Co., Ltd.
 68:78:4C		Nortel Networks
@@ -37568,6 +37580,7 @@
 74:45:2D		Huawei Device Co., Ltd.
 74:45:8A		Samsung Electronics Co.,Ltd
 74:45:CE		Cresyn
+74:46:0D		Hewlett Packard Enterprise
 74:46:87		Kingsignal Technology Co., Ltd.
 74:46:A0		Hewlett Packard
 74:46:B3		Texas Instruments
@@ -40231,6 +40244,7 @@
 84:EE:7F		Huawei Technologies Co.,Ltd
 84:EE:E4		Samsung Electronics Co.,Ltd
 84:EF:18		Intel Corporate
+84:F0:3B		Espressif Systems (Singapore) Pte. Ltd
 84:F1:17		Newseason
 84:F1:29		Metrascale Inc.
 84:F1:47		Cisco Systems, Inc
@@ -40510,6 +40524,7 @@
 88:71:E5		Amazon Technologies Inc.
 88:73:84		Toshiba
 88:73:98		K2E Tekpoint
+88:74:60		Huawei Device Co., Ltd.
 88:74:77		Huawei Technologies Co.,Ltd
 88:75:56		Cisco Systems, Inc
 88:75:98		Samsung Electronics Co.,Ltd
@@ -40654,6 +40669,7 @@
 88:B7:EB		Apple, Inc.
 88:B8:63		Hisense Visual Technology Co.,Ltd
 88:B8:6F		Infinix mobility limited
+88:B8:99		Huawei Device Co., Ltd.
 88:B8:D0		Dongguan Koppo Electronic Co.,Ltd
 88:B8:F7		NVIDIA Corporation
 88:B9:45		Apple, Inc.
@@ -42349,6 +42365,7 @@
 8C:1F:64:7A:50:00/36	Potter Electric Signal Co. LLC
 8C:1F:64:7A:60:00/36	OTMetric
 8C:1F:64:7A:70:00/36	Timegate Instruments Ltd.
+8C:1F:64:7A:80:00/36	Eldex Corporation
 8C:1F:64:7A:90:00/36	FemtoTools AG
 8C:1F:64:7A:A0:00/36	XSENSOR Technology Corp.
 8C:1F:64:7A:B0:00/36	DEUTA Werke GmbH
@@ -47473,6 +47490,7 @@ A4:79:E4		KLINFO Corp
 A4:7A:72		Arista Networks
 A4:7A:A4		Commscope
 A4:7A:CF		Vibicom Communications Inc.
+A4:7A:EB		Huawei Device Co., Ltd.
 A4:7B:1A		Huawei Device Co., Ltd.
 A4:7B:2C		Nokia
 A4:7B:52		JoulWatt Technology Co., Ltd
@@ -47743,6 +47761,7 @@ A4:FC:14		Apple, Inc.
 A4:FC:77		Mega Well Limited
 A4:FC:A1		Nokia Solutions and Networks GmbH & Co. KG
 A4:FC:CE		Security Expert Ltd.
+A4:FC:E7		Huawei Device Co., Ltd.
 A4:FF:95		Nokia
 A4:FF:9F		Xiaomi Communications Co Ltd
 A8:00:E3		Starkey Labs Inc.
@@ -47983,6 +48002,7 @@ A8:81:FE		Luxul Tech Co., Ltd
 A8:82:00		Hisense Electric Co.,Ltd
 A8:82:7F		CIBN Oriental Network(Beijing) CO.,Ltd
 A8:85:D7		Sangfor Technologies Inc.
+A8:86:46		AltoBeam Inc.
 A8:86:DD		Apple, Inc.
 A8:87:92		Broadband Antenna Tracking Systems
 A8:87:B3		Samsung Electronics Co.,Ltd
@@ -48205,6 +48225,7 @@ AC:0A:61		Labor S.r.L.
 AC:0B:FB		Espressif Inc.
 AC:0D:1B		LG Electronics (Mobile Communications)
 AC:0D:FE		Ekon GmbH - myGEKKO
+AC:0E:AB		Espressif Inc.
 AC:10:07		Arcadyan Corporation
 AC:10:65		KT Micro, Inc.
 AC:11:D3		Suzhou HOTEK  Video Technology Co. Ltd
@@ -49119,6 +49140,7 @@ B0:D1:D6		Nokia Shanghai Bell Co., Ltd.
 B0:D2:78		Texas Instruments
 B0:D2:F5		Vello Systems, Inc.
 B0:D4:1F		Mobititecabsolut S.A.
+B0:D4:E6		TP-Link Systems Inc.
 B0:D5:68		Shenzhen Cultraview Digital Technology Co., Ltd
 B0:D5:76		Apple, Inc.
 B0:D5:87		silex technology, Inc.
@@ -49350,6 +49372,7 @@ B4:3D:B2		Degreane Horizon
 B4:3E:3B		Viableware, Inc
 B4:40:A4		Apple, Inc.
 B4:40:DC		Samsung Electronics Co.,Ltd
+B4:41:16		Espressif Inc.
 B4:41:30		Jabil Circuit (Guangzhou) Ltd.
 B4:41:6B		GX India Pvt Ltd
 B4:41:7A		Shenzhen Gongjin Electronics Co.,Lt
@@ -49358,6 +49381,7 @@ B4:43:26		Huawei Technologies Co.,Ltd
 B4:43:89		Huawei Technologies Co.,Ltd
 B4:45:06		Dell Inc.
 B4:46:6B		Realtimeid As
+B4:47:35		Espressif Inc.
 B4:47:5E		Avaya Inc
 B4:47:F5		Earda Technologies co Ltd
 B4:4B:D2		Apple, Inc.
@@ -49728,6 +49752,7 @@ B4:FB:E4		Ubiquiti Inc
 B4:FB:F9		Huawei Technologies Co.,Ltd
 B4:FC:75		SEMA Electronics(HK) CO.,LTD
 B4:FC:7D		AVM Audiovisuelles Marketing und Computersysteme GmbH
+B4:FE:40		Guangzhou Haoyang Electronic Co., Ltd.
 B4:FE:8C		Centro Sicurezza Italia SpA
 B4:FE:B5		Espressif Systems (Singapore) Pte. Ltd
 B4:FF:98		Huawei Technologies Co.,Ltd
@@ -49776,6 +49801,7 @@ B8:1E:9E		Huawei Technologies Co.,Ltd
 B8:1E:A4		Liteon Technology Corporation
 B8:1F:3F		Espressif Inc.
 B8:1F:5E		Apption Labs Limited
+B8:1F:D6		Shenzhen Inovance Technology Co.,Ltd
 B8:20:8E		Panasonic Connect Co., Ltd.
 B8:20:E7		Guangzhou Horizontal Information & Network Integration Co. Ltd
 B8:21:1C		Apple, Inc.
@@ -52165,6 +52191,7 @@ C8:90:8A		Samsung Electronics Co.,Ltd
 C8:90:A8		Bouffalo Lab (Nanjing) Co., Ltd.
 C8:90:F7		Huawei Technologies Co.,Ltd
 C8:91:43		Nintendo Co.,Ltd
+C8:91:9D		Huawei Device Co., Ltd.
 C8:91:F9		Sagemcom Broadband SAS
 C8:93:46		MXCHIP Company Limited
 C8:93:83		Embedded Automation, Inc.
@@ -52954,6 +52981,7 @@ CC:DC:55		Dragonchip Limited
 CC:DD:28		Accton Technology Corporation
 CC:DD:58		Robert Bosch GmbH
 CC:DE:DE		Nokia
+CC:DF:02		Ruijie Networks Co.,LTD
 CC:E0:C3		EXTEN Technologies, Inc.
 CC:E0:DA		Baidu Online Network Technology (Beijing) Co., Ltd
 CC:E1:7F		Juniper Networks
@@ -53619,6 +53647,7 @@ D0:E4:4A		Murata Manufacturing Co., Ltd.
 D0:E4:8C		WITS Co., Ltd
 D0:E5:4D		Commscope
 D0:E5:81		Apple, Inc.
+D0:E7:75		Huawei Device Co., Ltd.
 D0:E7:82		AzureWave Technology Inc.
 D0:E8:28		Radiant Industries Incorporated
 D0:EA:11		Routerboard.com
@@ -54002,6 +54031,7 @@ D4:99:6C		Juniper Networks
 D4:9A:20		Apple, Inc.
 D4:9A:A0		Vnpt Technology
 D4:9A:F6		AzureWave Technology Inc.
+D4:9B:0C		Huawei Device Co., Ltd.
 D4:9B:5C		Chongqing Miedu Technology Co., Ltd.
 D4:9B:74		Kinetic Technologies
 D4:9C:28		JayBird LLC
@@ -55570,6 +55600,7 @@ E0:C6:3C		Sichuan Tianyi Comheart Telecom Co.,LTD
 E0:C6:B3		MilDef AB
 E0:C7:67		Apple, Inc.
 E0:C7:9D		Texas Instruments
+E0:C7:DB		Espressif Systems (Singapore) Pte. Ltd
 E0:C8:6A		SHENZHEN TW-SCIE Co., Ltd
 E0:C9:22		Jireh Energy Tech., Ltd.
 E0:C9:32		Intel Corporate
@@ -55856,6 +55887,7 @@ E4:60:4D		zte corporation
 E4:60:59		Pingtek Co., Ltd.
 E4:61:F4		shenzhen worldelite electronics co., LTD
 E4:62:51		Hao Cheng Group Limited
+E4:62:9B		Humax Networks
 E4:62:C4		Cisco Systems, Inc
 E4:63:FE		Fujian Star-Net Communication Co.,Ltd
 E4:64:47		EM Microelectronic
@@ -56292,6 +56324,7 @@ E8:61:7E		Liteon Technology Corporation
 E8:61:83		Black Diamond Advanced Technology, LLC
 E8:61:BE		Melec Inc.
 E8:62:BE		Intel Corporate
+E8:63:01		Shen Zhen Tenda Technology Co.,Ltd
 E8:65:38		Cloud Network Technology Singapore Pte. Ltd.
 E8:65:49		Cisco Systems, Inc
 E8:65:5F		Dell Inc.
@@ -56627,6 +56660,7 @@ E8:F9:D4		Huawei Technologies Co.,Ltd
 E8:FA:23		Huawei Device Co., Ltd.
 E8:FA:F7		Guangdong Uniteddata Holding Group Co., Ltd.
 E8:FB:1C		AzureWave Technology Inc.
+E8:FB:99		Espressif Inc.
 E8:FB:E9		Apple, Inc.
 E8:FC:5F		Ruckus Wireless
 E8:FC:60		ELCOM Innovations Private Limited
@@ -56912,6 +56946,7 @@ EC:84:39		Bitmain Development Pte. Ltd.
 EC:84:B4		Cig Shanghai Co Ltd
 EC:85:2F		Apple, Inc.
 EC:86:C4		Mellanox Technologies, Inc.
+EC:87:7C		Huawei Device Co., Ltd.
 EC:88:8F		Tp-Link Technologies Co.,Ltd.
 EC:88:92		Motorola Mobility LLC, a Lenovo Company
 EC:89:14		Huawei Technologies Co.,Ltd
@@ -58265,6 +58300,7 @@ F4:FE:3E		Apple, Inc.
 F4:FE:FB		Samsung Electronics Co.,Ltd
 F8:00:9D		Intracom Defense S.A.
 F8:00:A1		Huawei Technologies Co.,Ltd
+F8:00:C6		GD Midea Air-Conditioning Equipment Co.,Ltd.
 F8:01:13		Huawei Technologies Co.,Ltd
 F8:01:B4		LG Electronics
 F8:02:78		IEEE Registration Authority
