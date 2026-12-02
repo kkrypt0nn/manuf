@@ -17821,6 +17821,7 @@
 04:C1:03		Clover Network, Inc.
 04:C1:B9		Fiberhome Telecommunication Technologies Co.,LTD
 04:C1:D8		Huawei Device Co., Ltd.
+04:C2:20		Chengdu Ashining Technology Co.,Ltd.
 04:C2:3E		HTC Corporation
 04:C2:41		Nokia
 04:C2:9B		Aura Home, Inc.
@@ -18811,11 +18812,16 @@
 0C:44:C0		zte corporation
 0C:45:BA		Huawei Technologies Co.,Ltd
 0C:45:C6		IEEE Registration Authority
+0C:45:C6:00:00:00/28	Tdk Sensei
 0C:45:C6:10:00:00/28	Tianjin Umore Technology Co.，Ltd.
 0C:45:C6:30:00:00/28	Zeindia Tech Pvt Ltd
 0C:45:C6:40:00:00/28	Nokia
+0C:45:C6:50:00:00/28	Antillion Ltd
+0C:45:C6:60:00:00/28	Jiangmen Xiaolu Technology Co., Ltd.
 0C:45:C6:70:00:00/28	Ipmatika-Kazakhstan LLP
+0C:45:C6:80:00:00/28	Unitrontech
 0C:45:C6:90:00:00/28	Freckle Technologies, Inc
+0C:45:C6:A0:00:00/28	Astralink Technologies Pvt Ltd
 0C:45:C6:B0:00:00/28	Hefei BOE Vision-electronic Technology Co.,Ltd.
 0C:45:C6:D0:00:00/28	Shenzhen Jingheng Digital Technology Co., Ltd.
 0C:46:9D		MS Sedco
@@ -22858,6 +22864,7 @@
 28:C1:A0		Apple, Inc.
 28:C2:1F		Samsung Electro-Mechanics(Thailand)
 28:C2:DD		AzureWave Technology Inc.
+28:C5:0A		u-blox AG
 28:C5:38		Apple, Inc.
 28:C5:C8		HP Inc.
 28:C5:D2		Intel Corporate
@@ -42391,6 +42398,7 @@
 8C:1F:64:7C:60:00/36	Flextronics International Kft
 8C:1F:64:7C:70:00/36	Ascon Tecnologic S.r.l.
 8C:1F:64:7C:80:00/36	Jacquet Dechaume
+8C:1F:64:7C:90:00/36	Dea System Spa
 8C:1F:64:7C:C0:00/36	Kuntu Technology Limited Liability Compant
 8C:1F:64:7C:D0:00/36	Fugro Technology B.V.
 8C:1F:64:7C:E0:00/36	Shanghai smartlogic technology Co.,Ltd.
@@ -42561,6 +42569,7 @@
 8C:1F:64:8A:D0:00/36	Gateview Technologies
 8C:1F:64:8A:E0:00/36	Shenzhen Qunfang Technology Co., LTD.
 8C:1F:64:8A:F0:00/36	Ibeos
+8C:1F:64:8B:00:00/36	Vites GmbH
 8C:1F:64:8B:10:00/36	Viewpixel Pvt. Ltd.
 8C:1F:64:8B:20:00/36	Abbott Diagnostics Technologies AS
 8C:1F:64:8B:30:00/36	Hubbell Power Systems
@@ -43818,6 +43827,7 @@
 8C:1F:64:F5:A0:00/36	Telco Antennas Pty Ltd
 8C:1F:64:F5:B0:00/36	SemaConnect, Inc
 8C:1F:64:F5:C0:00/36	Flextronics International Kft
+8C:1F:64:F5:D0:00/36	Clockwork Dog
 8C:1F:64:F5:F0:00/36	TR7 Siber Savunma A.S.
 8C:1F:64:F6:00:00/36	Portrait Displays, Inc.
 8C:1F:64:F6:30:00/36	Quantum Media Systems
