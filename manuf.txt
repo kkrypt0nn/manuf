@@ -18826,6 +18826,7 @@
 0C:45:C6:B0:00:00/28	Hefei BOE Vision-electronic Technology Co.,Ltd.
 0C:45:C6:C0:00:00/28	LambdaConcept
 0C:45:C6:D0:00:00/28	Shenzhen Jingheng Digital Technology Co., Ltd.
+0C:45:C6:E0:00:00/28	Depths For Safety international and investment
 0C:46:9D		MS Sedco
 0C:47:3D		Hitron Technologies. Inc
 0C:47:A9		IEEE Registration Authority
@@ -31607,6 +31608,7 @@
 64:AE:0C		Cisco Systems, Inc
 64:AE:88		Polytec GmbH
 64:AE:F1		Qingdao Hisense Electronics Co.,Ltd.
+64:AF:ED		StorMagic Ltd
 64:B0:A6		Apple, Inc.
 64:B0:E8		Huawei Device Co., Ltd.
 64:B2:1D		Chengdu Phycom Tech Co., Ltd.
@@ -42875,6 +42877,7 @@
 8C:1F:64:A3:40:00/36	Potter Electric Signal Co. LLC
 8C:1F:64:A3:50:00/36	Joust Security Inc.
 8C:1F:64:A3:60:00/36	Dongguan Gago Electronics Co.,Ltd
+8C:1F:64:A3:70:00/36	Superb Optotronics Ltd.
 8C:1F:64:A3:80:00/36	NuGrid Power
 8C:1F:64:A3:90:00/36	MG s.r.l.
 8C:1F:64:A3:B0:00/36	Fujian Satlink Electronics Co., Ltd
@@ -43758,6 +43761,7 @@
 8C:1F:64:ED:B0:00/36	ADL Systems
 8C:1F:64:ED:C0:00/36	Infosoft Digital Design and Services P L
 8C:1F:64:ED:D0:00/36	OnDis Solutions Ltd
+8C:1F:64:ED:E0:00/36	Immutable Synergy
 8C:1F:64:ED:F0:00/36	Xlera Solutions, LLC
 8C:1F:64:EE:00:00/36	CEM Ltd
 8C:1F:64:EE:10:00/36	PuS GmbH und Co. KG
@@ -48906,6 +48910,7 @@ B0:4A:B4		Motorola Mobility LLC, a Lenovo Company
 B0:4B:68		NAKAYO Inc
 B0:4B:BF		Pt Han Sung Electoronics Indonesia
 B0:4C:05		Fresenius Medical Care Deutschland GmbH
+B0:4C:26		Annapurna labs
 B0:4E:26		Tp-Link Technologies Co.,Ltd.
 B0:4F:13		Dell Inc.
 B0:4F:3C		Genuine Optics
@@ -49120,6 +49125,8 @@ B0:C4:E7		Samsung Electronics Co.,Ltd
 B0:C5:3C		Cisco Systems, Inc
 B0:C5:54		D-Link International
 B0:C5:59		Samsung Electronics Co.,Ltd
+B0:C5:93:80:00:00/28	ShenZhen Rti-Tek co., Ltd.
+B0:C5:93:A0:00:00/28	Suzhou Inovance Automotive Co.,Ltd
 B0:C5:CA		IEEE Registration Authority
 B0:C5:CA:00:00:00/28	EM-Tech
 B0:C5:CA:10:00:00/28	Ivk-Sayany
