@@ -18498,6 +18498,7 @@
 08:A6:BC		Amazon Technologies Inc.
 08:A6:F7		Espressif Inc.
 08:A7:C0		Vantiva USA LLC
+08:A7:E9		Cisco Systems, Inc
 08:A8:42		Huawei Device Co., Ltd.
 08:A8:A1		Cyclotronics Power Concepts, Inc
 08:A9:5A		AzureWave Technology Inc.
@@ -44822,6 +44823,7 @@
 90:94:E4		D-Link International
 90:95:07		Huawei Technologies Co.,Ltd
 90:96:F3		Buffalo.Inc
+90:97:2E		Cisco Systems, Inc
 90:97:D5		Espressif Inc.
 90:97:F3		Samsung Electronics Co.,Ltd
 90:98:38		Huawei Device Co., Ltd.
@@ -46031,6 +46033,7 @@
 98:C0:EB		Global Regency Ltd
 98:C3:77		Espressif Inc.
 98:C3:D2		Ningbo Sanxing Medical Electric Co.,Ltd
+98:C4:00		Cisco Systems, Inc
 98:C5:B3		New H3C Technologies Co., Ltd
 98:C5:DB		Ericsson AB
 98:C7:A4		Shenzhen HS Fiber Communication Equipment CO., LTD
@@ -54780,6 +54783,7 @@ D8:FE:8F		IDFone Co., Ltd.
 D8:FE:E3		D-Link International
 D8:FF:C3		Shenzhen 3SNIC information technology company Limited
 DA:0D:38		Farpointe Data, Inc.
+DA:14:97		PDQ Industries LLC
 DA:19:B3		LG Uplus
 DA:1C:21		Sesam GmbH
 DA:1E:56		OSNexus
@@ -55414,6 +55418,7 @@ E0:38:2D:C0:00:00/28	SiLAND Chengdu Technology Co., Ltd
 E0:38:2D:D0:00:00/28	Kepler Communications Inc.
 E0:38:2D:E0:00:00/28	Anysafe
 E0:38:3F		zte corporation
+E0:38:B0		Cisco Systems, Inc
 E0:39:D7		Plexxi, Inc.
 E0:3A:AA		Intel Corporate
 E0:3C:1C		IEEE Registration Authority
