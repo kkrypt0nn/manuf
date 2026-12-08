@@ -22275,6 +22275,7 @@
 24:86:F4		Ctek, Inc.
 24:87:07		SEnergy Corporation
 24:88:94		shenzhen lensun Communication Technology LTD
+24:89:10		Tecno Mobile Limited
 24:8A:07		Mellanox Technologies, Inc.
 24:8A:B3		ICTK Co., Ltd.
 24:8B:E0		Sichuan Tianyi Comheart Telecom Co.,LTD
@@ -22423,6 +22424,7 @@
 24:D8:1E		MirWifi,Joint-Stock Company
 24:D9:04		Sichuan Changhong Network Technologies Co., Ltd.
 24:D9:21		Avaya Inc
+24:D9:76		Routerboard.com
 24:DA:11		NO NDA Inc
 24:DA:33		Huawei Technologies Co.,Ltd
 24:DA:9B		Motorola Mobility LLC, a Lenovo Company
@@ -25287,6 +25289,7 @@
 38:EC:E4		Samsung Electronics Co.,Ltd
 38:ED:18		Cisco Systems, Inc
 38:EE:9D		Anedo Ltd.
+38:EE:C4		Google, Inc.
 38:EF:E3		Ingenico Terminals Sas
 38:F0:98		Vapor Stone Rail Systems
 38:F0:BB		CompuSoft A/S
@@ -27092,6 +27095,7 @@
 44:56:E2		Sichuan Tianyi Comheart Telecom Co.,LTD
 44:57:9F		Beijing Xiaomi Mobile Software Co., Ltd
 44:58:29		Cisco SPVTG
+44:58:E4		Motorola Mobility LLC, a Lenovo Company
 44:59:25		Square Inc.
 44:59:43		zte corporation
 44:59:9F		Criticare Systems, Inc
@@ -27693,6 +27697,7 @@
 48:7B:6B		Huawei Technologies Co.,Ltd
 48:7D:2E		Tp-Link Technologies Co.,Ltd.
 48:7E:48		Earda Technologies co Ltd
+48:7E:6A		Chipsea Technologies (Shenzhen) Corp.
 48:7F:80		FRITZ! Technology GmbH
 48:80:02		Cisco Systems, Inc
 48:81:4E		E&M SOLUTION CO,.Ltd
@@ -32226,6 +32231,7 @@
 68:EF:AB		Vention
 68:EF:BD		Cisco Systems, Inc
 68:EF:DC		Apple, Inc.
+68:F0:17		Google, Inc.
 68:F0:6D		Along Industrial Co., Limited
 68:F0:B5		Honor Device Co., Ltd.
 68:F0:BC		Shenzhen LiWiFi Technology Co., Ltd
@@ -48198,6 +48204,7 @@ A8:D6:D9		Cloud Network Technology Singapore Pte. Ltd.
 A8:D8:28		Ascensia Diabetes Care
 A8:D8:61		Itel Mobile Limited
 A8:D8:8A		Wyconn
+A8:D8:8D		Motorola Mobility LLC, a Lenovo Company
 A8:DA:01		Shenzhen NUOLIJIA Digital Technology Co.,Ltd
 A8:DA:0C		Servercom (India) Private Limited
 A8:DB:03		Samsung Electro-Mechanics(Thailand)
@@ -51220,6 +51227,7 @@ C0:B8:B1		BitBox Ltd
 C0:B8:E6		Ruijie Networks Co.,LTD
 C0:BA:1F		Xiamen Milesight IoT Co., Ltd.
 C0:BA:E6		Zenitel GB Ltd
+C0:BA:ED		Baovix Technology Co.,Ltd
 C0:BC:9A		Huawei Technologies Co.,Ltd
 C0:BD:42		ZPA Smart Energy a.s.
 C0:BD:C8		Samsung Electronics Co.,Ltd
@@ -53882,6 +53890,7 @@ D4:31:27		Ruijie Networks Co.,LTD
 D4:31:9D		Sinwatec
 D4:32:60		GoPro
 D4:32:66		Fike Corporation
+D4:33:C4		Earda Technologies co Ltd
 D4:35:1D		Vantiva Technologies Belgium
 D4:35:38		Beijing Xiaomi Mobile Software Co., Ltd
 D4:35:4A		ALAXALA Networks Corporation
@@ -56784,7 +56793,7 @@ E8:FF:F4		Apple, Inc.
 EA:11:5D		Autovision Technology Inc.
 EA:1E:D0		ZIGPOS GmbH
 EA:27:01		ACCE Technology Corp.
-EA:2A:DB		Labs Network Industrie 4. 0 e.V.
+EA:2A:DB		University of Stuttgart
 EA:34:B4		ThinkRF Inc.
 EA:60:76		CloudSimple, Inc.
 EA:8F:96		Proficium, LLC
@@ -58420,6 +58429,7 @@ F8:04:2E		Samsung Electro-Mechanics(Thailand)
 F8:05:1C		DRS Imaging and Targeting Solutions
 F8:05:84		EM Microelectronic
 F8:07:5D		Huawei Device Co., Ltd.
+F8:07:AF		Nanjing Qinheng Microelectronics Co., Ltd.
 F8:08:4F		Sagemcom Broadband SAS
 F8:09:A4		Henan Thinker Rail Transportation Research Inc.
 F8:0B:BE		Commscope
