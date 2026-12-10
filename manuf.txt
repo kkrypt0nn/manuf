@@ -17560,6 +17560,7 @@
 04:4A:C6		Aipon Electronics Co., Ltd
 04:4B:A5		Shenzhen Mercury Communication Technologies Co.,Ltd.
 04:4B:B1		Huawei Device Co., Ltd.
+04:4B:C5		Welink Robotics Technology (Shenzhen) Co., Ltd.
 04:4B:ED		Apple, Inc.
 04:4B:FF		GuangZhou Hedy Digital Technology Co., Ltd
 04:4C:EF		Fujian Sanao Technology Co.,Ltd
@@ -22667,6 +22668,7 @@
 28:44:30		Arcade Communications Ltd.
 28:44:F4		Honor Device Co., Ltd.
 28:45:AC		Huawei Device Co., Ltd.
+28:47:47		Gsd Viet Nam Technology Company Limited
 28:47:AA		Nokia Corporation
 28:48:46		GridCentric Inc.
 28:48:E7		Huawei Device Co., Ltd.
@@ -28946,6 +28948,7 @@
 50:A0:BF		Alba Fiber Systems Inc.
 50:A1:32		Shenzhen MiaoMing  Intelligent Technology Co.,Ltd
 50:A1:F3		Huawei Device Co., Ltd.
+50:A3:D5		Microchip Technology Inc.
 50:A4:C8		Samsung Electronics Co.,Ltd
 50:A4:D0		IEEE Registration Authority
 50:A4:D0:00:00:00/28	Traxens
@@ -41566,6 +41569,7 @@
 8C:1F:64:33:20:00/36	Nexet Llc
 8C:1F:64:33:40:00/36	OutdoorLink
 8C:1F:64:33:80:00/36	Rheingold Heavy LLC
+8C:1F:64:33:90:00/36	European Engineering & Consultancy Ltd
 8C:1F:64:33:C0:00/36	Hubris Technologies Private Limited
 8C:1F:64:33:D0:00/36	Arrow (China) Electronics Trading Co., Ltd.
 8C:1F:64:33:E0:00/36	Scanmeg
@@ -42144,6 +42148,7 @@
 8C:1F:64:62:E0:00/36	ViewSonic Corp
 8C:1F:64:62:F0:00/36	Pro Design Electronic GmbH
 8C:1F:64:63:10:00/36	Haiyang Olix Co.,Ltd.
+8C:1F:64:63:20:00/36	Di-Nikko Engineering Co., Ltd.
 8C:1F:64:63:30:00/36	Gyros Protein Technologies AB
 8C:1F:64:63:40:00/36	Aml
 8C:1F:64:63:60:00/36	Europe Trade
@@ -42320,6 +42325,7 @@
 8C:1F:64:71:B0:00/36	Adasky Ltd.
 8C:1F:64:71:C0:00/36	Nebero Systems Private Limted
 8C:1F:64:71:D0:00/36	Epigon spol. s r.o.
+8C:1F:64:71:E0:00/36	ATrack Technology Inc.
 8C:1F:64:72:00:00/36	Hangzhou Huasu Technology CO., LTD.
 8C:1F:64:72:10:00/36	M/S Milind Ramachandra Rajwade
 8C:1F:64:72:20:00/36	Artome Oy
@@ -42402,6 +42408,7 @@
 8C:1F:64:78:30:00/36	VMA GmbH
 8C:1F:64:78:40:00/36	Maysun Corporation
 8C:1F:64:78:70:00/36	Tabology
+8C:1F:64:78:80:00/36	Suruga Seiki Co.,Ltd.
 8C:1F:64:78:90:00/36	DEUTA Werke GmbH
 8C:1F:64:78:B0:00/36	Senso2Me Nv
 8C:1F:64:78:F0:00/36	Connection Systems
@@ -43725,6 +43732,7 @@
 8C:1F:64:E8:00:00/36	Power Electronics Espana, S.L.
 8C:1F:64:E8:10:00/36	Sunair Electronics
 8C:1F:64:E8:20:00/36	SMITEC S.p.A.
+8C:1F:64:E8:40:00/36	Hemona Electroacoustics Private Limited
 8C:1F:64:E8:60:00/36	ComVetia AG
 8C:1F:64:E8:70:00/36	Chemi-Con
 8C:1F:64:E8:80:00/36	SiFive Inc
@@ -43796,6 +43804,7 @@
 8C:1F:64:EE:00:00/36	CEM Ltd
 8C:1F:64:EE:10:00/36	PuS GmbH und Co. KG
 8C:1F:64:EE:30:00/36	Sichuan Huacun Zhigu Technology Co.,Ltd
+8C:1F:64:EE:40:00/36	Siemens Industry Software Inc.
 8C:1F:64:EE:60:00/36	Lynkx
 8C:1F:64:EE:70:00/36	CIAB Tech, LLC
 8C:1F:64:EE:80:00/36	Global Organ Group B.V.
@@ -43810,6 +43819,7 @@
 8C:1F:64:EF:40:00/36	Mediaport Systems Ltd
 8C:1F:64:EF:50:00/36	Sigma Defense Systems LLC
 8C:1F:64:EF:60:00/36	Uncommon Group Inc
+8C:1F:64:EF:70:00/36	Jonas services, s.r.o.
 8C:1F:64:EF:80:00/36	Northwest Central Indiana Community Partnerships Inc dba Wabash Heartland Innovation Network (WHIN)
 8C:1F:64:EF:B0:00/36	Warecube,Inc
 8C:1F:64:EF:C0:00/36	LonTen Technology（BeiJing）Co.,LTD.
@@ -44854,6 +44864,7 @@
 90:A1:BA		PNetworks Electronics Information
 90:A2:10		United Telecoms Ltd
 90:A2:5B		Apple, Inc.
+90:A2:5D		Shenzhen Hailingwei Electronics Co.,Ltd
 90:A2:DA		Gheo Sa
 90:A3:65		HMD Global Oy
 90:A4:6A		Sisnet Co., Ltd
