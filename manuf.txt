@@ -20382,6 +20382,7 @@
 18:34:AF		Kaon Group Co., Ltd.
 18:35:D1		Commscope
 18:36:72		Shaoxing ShunChuang Technology CO.,LTD
+18:36:90		Shanghai Panelmate Electronics Co.,Ltd
 18:36:FC		Elecsys International Corporation
 18:38:25		Wuhan Lingjiu High-tech Co.,Ltd.
 18:38:64		Cap-Tech International Co., Ltd.
@@ -25872,6 +25873,7 @@
 3C:EC:EF		Super Micro Computer, Inc.
 3C:EF:11		Huawei Technologies Co.,Ltd
 3C:EF:42		TCT mobile ltd
+3C:EF:59		Beijing Xiaomi Mobile Software Co., Ltd
 3C:EF:8C		Zhejiang Dahua Technology Co., Ltd.
 3C:EF:A5		Cloud Network Technology Singapore Pte. Ltd.
 3C:F0:11		Intel Corporate
@@ -31640,6 +31642,7 @@
 64:B5:C6		Nintendo Co.,Ltd
 64:B5:F2		Samsung Electronics Co.,Ltd
 64:B6:23		Schrack Seconet Care Communication GmbH
+64:B6:40		Bouffalo Lab (Nanjing) Co., Ltd.
 64:B6:4A		ViVOtech, Inc.
 64:B7:08		Espressif Inc.
 64:B8:53		Samsung Electronics Co.,Ltd
@@ -31648,6 +31651,7 @@
 64:BA:A4		zte corporation
 64:BA:BD		SDJ Technologies, Inc.
 64:BB:1E		Earda Technologies co Ltd
+64:BB:8F		NUU, Inc.
 64:BC:0C		LG Electronics (Mobile Communications)
 64:BC:11		CombiQ AB
 64:BC:43		Huawei Technologies Co.,Ltd
@@ -32470,6 +32474,7 @@
 6C:48:A6		Fiberhome Telecommunication Technologies Co.,LTD
 6C:49:C1		o2ones Co., Ltd.
 6C:4A:39		Bita
+6C:4A:68		Sky Uk Limited
 6C:4A:74		Aerodisk Llc
 6C:4A:85		Apple, Inc.
 6C:4B:7F		Vossloh-Schwabe Deutschland GmbH
@@ -40943,6 +40948,7 @@
 8C:19:2D:E0:00:00/28	Elcon AB
 8C:19:52		Amazon Technologies Inc.
 8C:19:B5		Arcadyan Corporation
+8C:1A:47		Liteon Technology Corporation
 8C:1A:50		China Mobile Group Device Co.,Ltd.
 8C:1A:BF		Samsung Electronics Co.,Ltd
 8C:1A:F3		Shenzhen Gooxi Information Security CO.,Ltd.
@@ -41484,6 +41490,7 @@
 8C:1F:64:2B:90:00/36	Ultrasonic Engineering Co., Ltd.
 8C:1F:64:2B:B0:00/36	Chakra Technology Ltd
 8C:1F:64:2B:C0:00/36	DEUTA Werke GmbH
+8C:1F:64:2B:D0:00/36	SEVENSTAX GmbH
 8C:1F:64:2B:F0:00/36	Gogo Business Aviation
 8C:1F:64:2C:00:00/36	Tieline Research Pty Ltd
 8C:1F:64:2C:20:00/36	Tex Computer Srl
@@ -43308,6 +43315,7 @@
 8C:1F:64:C3:80:00/36	Eco-Adapt
 8C:1F:64:C3:90:00/36	Expromo Europe A/S
 8C:1F:64:C3:A0:00/36	YUSUR Technology Co., Ltd.
+8C:1F:64:C3:C0:00/36	MB connect line GmbH
 8C:1F:64:C3:E0:00/36	ISMA Microsolutions INC
 8C:1F:64:C3:F0:00/36	Sonic Corporation
 8C:1F:64:C4:00:00/36	Sciospec Scientific Instruments GmbH
@@ -46194,6 +46202,7 @@
 98:FE:E1		Apple, Inc.
 98:FF:6A		OTEC(Shanghai)Technology Co.,Ltd.
 98:FF:D0		Lenovo Mobile Communication Technology Ltd.
+9A:13:B1		Newracom Inc.
 9A:1B:22		InfoCore Co.,Ltd.
 9A:27:1B		CelAudio (Beijing) Technology Inc
 9A:29:95		Shenzhen Rundian Innovation Technology Co., Ltd.
@@ -48521,6 +48530,7 @@ AC:6B:AC		Jenny Science AG
 AC:6C:90		Samsung Electronics Co.,Ltd
 AC:6E:1A		Shenzhen Gongjin Electronics Co.,Lt
 AC:6F:4F		Enspert Inc
+AC:6F:73		Beijing Xiaomi Mobile Software Co., Ltd
 AC:6F:BB		TATUNG Technology Inc.
 AC:6F:D9		Valueplus Inc.
 AC:71:0C		China Mobile Group Device Co.,Ltd.
@@ -49181,6 +49191,7 @@ B0:C5:93:20:00:00/28	Mb Srl
 B0:C5:93:30:00:00/28	Rongmeng Yueshi (Shanghai) Sports Technology Co., Ltd.
 B0:C5:93:40:00:00/28	LANDERT Group AG
 B0:C5:93:50:00:00/28	Lens Technology (Xiangtan) Co.,Ltd
+B0:C5:93:60:00:00/28	Ganzhou Lingganxin Technology Co., Ltd.
 B0:C5:93:70:00:00/28	Shenzhen Macloud Intelligent Technology Co.,Ltd
 B0:C5:93:80:00:00/28	ShenZhen Rti-Tek co., Ltd.
 B0:C5:93:90:00:00/28	FlexHome.Energy GmbH
@@ -49302,6 +49313,7 @@ B0:F1:D8		Apple, Inc.
 B0:F1:EC		AMPAK Technology, Inc.
 B0:F2:08		AVM Audiovisuelles Marketing und Computersysteme GmbH
 B0:F2:F6		Samsung Electronics Co.,Ltd
+B0:F3:D3		Sichuan Tianyi Comheart Telecom Co.,LTD
 B0:F3:E9		PATEO CONNECT (Xiamen) Co., Ltd.
 B0:F5:30		Hitron Technologies. Inc
 B0:F5:C8		AMPAK Technology Inc.
@@ -54637,6 +54649,7 @@ D8:9D:67		Hewlett Packard
 D8:9D:B9		eMegatech International Corp.
 D8:9E:3F		Apple, Inc.
 D8:9E:61		Huawei Device Co., Ltd.
+D8:9E:81		Sky Uk Limited
 D8:9E:D4		Fiberhome Telecommunication Technologies Co.,LTD
 D8:9E:F3		Dell Inc.
 D8:A0:11		WiZ
@@ -56358,6 +56371,7 @@ E8:2C:6D		SmartRG, Inc.
 E8:2D:79		AltoBeam Inc.
 E8:2E:0C		NETINT Technologies Inc.
 E8:2E:24		Out of the Fog Research LLC
+E8:2F:C6		Sichuan Tianyi Comheart Telecom Co.,LTD
 E8:31:CD		Espressif Inc.
 E8:33:0D		Xaptec GmbH
 E8:33:81		Commscope
