@@ -30192,6 +30192,7 @@
 58:FF:A1		zte corporation
 5A:03:BA		Wireless Broadband Alliance, Inc
 5A:18:FF		FiRa Consortium
+5A:30:C3		Wuxi Micro Innovation Integrated Circuit Design Co., Ltd
 5A:55:AD		Disruptive Cities SAPI DE CV
 5A:6B:B4		Xconn Technologies
 5A:73:CF		Gogo Business Aviation
@@ -37687,6 +37688,7 @@
 74:5E:A5		shenzhen trolink  Technology Co.,Ltd
 74:5E:B4		Yokowo Co., Ltd.
 74:5F:00		Samsung Semiconductor Inc.
+74:5F:12		Wuxi Funide Digital Co.,Ltd
 74:5F:90		LAM Technologies
 74:5F:AE		Tsl Ppl
 74:60:4C		Rode
@@ -41962,6 +41964,7 @@
 8C:1F:64:52:A0:00/36	Hiwin Mikrosystem Corp.
 8C:1F:64:52:D0:00/36	Cubic ITS, Inc. dba GRIDSMART Technologies
 8C:1F:64:52:E0:00/36	CLOUD TELECOM Inc.
+8C:1F:64:52:F0:00/36	CONTROL SYSTEMS Srl
 8C:1F:64:53:00:00/36	SIPazon AB
 8C:1F:64:53:10:00/36	EA Elektro-Automatik GmbH
 8C:1F:64:53:20:00/36	Seongwon Eng Co.,Ltd
@@ -42047,6 +42050,7 @@
 8C:1F:64:5A:10:00/36	Breas Medical AB
 8C:1F:64:5A:20:00/36	CMI, Inc.
 8C:1F:64:5A:40:00/36	Dave Srl
+8C:1F:64:5A:50:00/36	Condor Elektronik Scharco GmbH
 8C:1F:64:5A:60:00/36	Kinney Industries, Inc
 8C:1F:64:5A:70:00/36	Rch Spa
 8C:1F:64:5A:80:00/36	Versabyte Data Systems Pvt Ltd
@@ -42326,6 +42330,7 @@
 8C:1F:64:71:20:00/36	Nexion Data Systems P/L
 8C:1F:64:71:30:00/36	Nstek Co., Ltd.
 8C:1F:64:71:50:00/36	Internet Protocolo Logica Sl
+8C:1F:64:71:70:00/36	SpinDrive Oy
 8C:1F:64:71:80:00/36	Abb
 8C:1F:64:71:90:00/36	delResearch, LLC
 8C:1F:64:71:A0:00/36	Chell Instruments Ltd
@@ -49199,6 +49204,7 @@ B0:C5:93:A0:00:00/28	Suzhou Inovance Automotive Co.,Ltd
 B0:C5:93:B0:00:00/28	Henan Yuxin Precision Technology Co.,Ltd
 B0:C5:93:C0:00:00/28	Esavvo International Limited
 B0:C5:93:D0:00:00/28	AMKmotion GmbH + Co. KG
+B0:C5:93:E0:00:00/28	HighFinesse Laser and Electronic Systems GmbH
 B0:C5:CA		IEEE Registration Authority
 B0:C5:CA:00:00:00/28	EM-Tech
 B0:C5:CA:10:00:00/28	Ivk-Sayany
@@ -59339,6 +59345,7 @@ FC:A0:F3		Huawei Technologies Co.,Ltd
 FC:A1:3E		Samsung Electronics Co.,Ltd
 FC:A1:83		Amazon Technologies Inc.
 FC:A2:2A		PT. Callysta Multi Engineering
+FC:A2:3A		Unionman Technology Co.,Ltd
 FC:A2:7E		Huawei Technologies Co.,Ltd
 FC:A2:DF		IEEE Registration Authority
 FC:A2:DF:00:00:00/28	Solink Corporation
