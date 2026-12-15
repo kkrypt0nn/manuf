@@ -27172,6 +27172,8 @@
 44:74:6C		Sony Corporation
 44:75:4C		IEEE Registration Authority
 44:75:4C:00:00:00/28	Guangzhou Felicity Solar Technology Co., Ltd
+44:75:4C:20:00:00/28	Zenali Innovative Technologies Private Limted
+44:75:4C:30:00:00/28	Triorail Bahnfunk GmbH
 44:75:4C:50:00:00/28	Nuance Hearing Ltd.
 44:75:4C:60:00:00/28	Brown Bear Technologies, LLC.
 44:75:4C:80:00:00/28	Shenzhen RimeLynx Technology Co., Ltd.
@@ -30161,7 +30163,7 @@
 58:ED:99		zte corporation
 58:EE:CE		Icon Time Systems
 58:EF:68		Belkin International Inc.
-58:F1:02		BLU Products Inc.
+58:F1:02		BLU Products Inc
 58:F2:FC		Huawei Device Co., Ltd.
 58:F3:87		Airios
 58:F3:9C		Cisco Systems, Inc
@@ -49124,6 +49126,7 @@ B0:98:BC		Huawei Device Co., Ltd.
 B0:99:28		Fujitsu Limited
 B0:99:5A		Huawei Technologies Co.,Ltd
 B0:99:D7		Samsung Electronics Co.,Ltd
+B0:9A:0E		TSN Lab, Inc.
 B0:9A:E2		STEMMER IMAGING GmbH
 B0:9B:D4		GNH Software India Private Limited
 B0:9C:18		Shenzhen Taichi Technology Limited
@@ -51314,6 +51317,7 @@ C0:CB:F1		Mobiwire Mobiles (NingBo) Co., LTD
 C0:CC:42		Sichuan Tianyi Comheart Telecom Co.,LTD
 C0:CC:F8		Apple, Inc.
 C0:CD:D6		Espressif Inc.
+C0:CE:A4		BLU Products Inc
 C0:CE:CD		Apple, Inc.
 C0:CF:64		Hangzhou Zenith Electron Co.,Ltd
 C0:CF:A3		Creative Electronics & Software, Inc.
@@ -52175,6 +52179,7 @@ C8:4D:34		LIONS Taiwan Technology Inc.
 C8:4D:44		Shenzhen Jiapeng Huaxiang Technology Co.,Ltd
 C8:4F:0E		Integrated Device Technology (Malaysia) Sdn. Bhd.
 C8:4F:86		Sophos Ltd
+C8:50:91		Performance Drone Works
 C8:50:CE		Huawei Technologies Co.,Ltd
 C8:50:E9		Raisecom Technology CO., LTD
 C8:51:42		Samsung Electronics Co.,Ltd
@@ -52895,7 +52900,7 @@ CC:76:69		Seetech
 CC:77:C9		Fiberhome Telecommunication Technologies Co.,LTD
 CC:78:5F		Apple, Inc.
 CC:78:AB		Texas Instruments
-CC:79:4A		BLU Products Inc.
+CC:79:4A		BLU Products Inc
 CC:79:B8		Lunar Energy
 CC:79:CF		Shenzhen Rf-Link Technology Co.,Ltd.
 CC:79:D7		Cisco Systems, Inc
@@ -54518,6 +54523,7 @@ D8:47:10		Sichuan Changhong Electric Ltd.
 D8:47:32		Tp-Link Technologies Co.,Ltd.
 D8:47:8F		Microchip Technology Inc.
 D8:47:BB		Huawei Device Co., Ltd.
+D8:48:8E		Hutchison International
 D8:48:EE		Hangzhou Xueji Technology Co., Ltd.
 D8:49:0B		Huawei Technologies Co.,Ltd
 D8:49:2F		Canon Inc.
