@@ -22741,6 +22741,7 @@
 28:76:10		IgniteNet
 28:76:81		Silicon Laboratories
 28:76:CD		Funshion Online Technologies Co.,Ltd
+28:76:F6		Neuron Industries
 28:77:77		zte corporation
 28:77:B1		Tri plus grupa d.o.o.
 28:77:F1		Apple, Inc.
@@ -27028,6 +27029,7 @@
 44:2A:FF		E3 Technology, Inc.
 44:2B:03		Cisco Systems, Inc
 44:2C:05		AMPAK Technology, Inc.
+44:2C:AE		Mellanox Technologies, Inc.
 44:2D:49		Extreme Networks, Inc.
 44:30:3F		Huawei Technologies Co.,Ltd
 44:31:92		Hewlett Packard
@@ -44298,6 +44300,7 @@
 8C:7C:92		Apple, Inc.
 8C:7C:B5		Hon Hai Precision Ind. Co.,Ltd.
 8C:7C:FF		Brocade Communications Systems LLC
+8C:7E:7A		Mellanox Technologies, Inc.
 8C:7E:B3		Lytro, Inc.
 8C:7F:3B		Commscope
 8C:81:26		Arcom
@@ -48890,6 +48893,7 @@ B0:0D:A8		Sagemcom Broadband SAS
 B0:10:41		Hon Hai Precision Ind. Co.,Ltd.
 B0:10:4B		Fiberhome Telecommunication Technologies Co.,LTD
 B0:10:A0		Texas Instruments
+B0:11:F8		Mellanox Technologies, Inc.
 B0:12:03		Dynamics Hong Kong Limited
 B0:12:66		Futaba-Kikaku
 B0:14:08		Lightspeed International Co.
@@ -53388,6 +53392,7 @@ D0:3E:7D		Chipsea Technologies (Shenzhen) Corp.
 D0:3F:27		Wyze Labs Inc
 D0:3F:AA		Apple, Inc.
 D0:40:BE		Npo Rps Llc
+D0:40:C1		Mellanox Technologies, Inc.
 D0:40:EF		Murata Manufacturing Co., Ltd.
 D0:41:C9		Fiberhome Telecommunication Technologies Co.,LTD
 D0:43:1E		Dell Inc.
