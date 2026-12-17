@@ -25517,6 +25517,7 @@
 3C:36:3D		Nokia Corporation
 3C:36:6A		Huawei Technologies Co.,Ltd
 3C:36:E4		Commscope
+3C:37:0C		Cisco Systems, Inc
 3C:37:12		AVM Audiovisuelles Marketing und Computersysteme GmbH
 3C:37:86		Netgear
 3C:38:1F		Huawei Device Co., Ltd.
@@ -30415,6 +30416,7 @@
 5C:61:99		Cloud Network Technology Singapore Pte. Ltd.
 5C:62:5A		Canon Inc.
 5C:62:8B		TP-Link Systems Inc
+5C:63:6C		Cisco Systems, Inc
 5C:63:B0		Fortinet, Inc.
 5C:63:BF		Tp-Link Technologies Co.,Ltd.
 5C:63:C9		Intellithings Ltd.
@@ -44841,6 +44843,7 @@
 90:84:2B		LEGO System A/S
 90:84:8B		HDR10+ Technologies, LLC
 90:84:8E		Fujian Star-Net Communication Co.,Ltd
+90:85:93		Cisco Systems, Inc
 90:86:74		Sichuan Tianyi Comheart Telecom Co.,LTD
 90:86:9B		zte corporation
 90:88:55		Cisco Systems, Inc
@@ -47605,6 +47608,7 @@ A4:6C:F1		Samsung Electronics Co.,Ltd
 A4:6D:33		Phyplus Technology (Shanghai) Co., Ltd
 A4:6D:A4		Huawei Technologies Co.,Ltd
 A4:6D:D4		Silicon Laboratories
+A4:6E:17		Cisco Systems, Inc
 A4:6E:79		DFT System Co.Ltd
 A4:6E:A7		Dx Antenna Co.,Ltd.
 A4:70:D6		Motorola Mobility LLC, a Lenovo Company
