@@ -27182,6 +27182,7 @@
 44:75:4C:10:00:00/28	Fasetto, Inc
 44:75:4C:20:00:00/28	Zenali Innovative Technologies Private Limted
 44:75:4C:30:00:00/28	Triorail Bahnfunk GmbH
+44:75:4C:40:00:00/28	Cicor Romania Srl
 44:75:4C:50:00:00/28	Nuance Hearing Ltd.
 44:75:4C:60:00:00/28	Brown Bear Technologies, LLC.
 44:75:4C:80:00:00/28	Shenzhen RimeLynx Technology Co., Ltd.
@@ -27451,6 +27452,7 @@
 44:FB:5A		zte corporation
 44:FB:76		vivo Mobile Communication Co., Ltd.
 44:FD:A3		Everysight LTD.
+44:FD:C8		Armstrong International, Inc.
 44:FE:3B		Arcadyan Corporation
 44:FE:EF		Guangdong Oppo Mobile Telecommunications Corp.,Ltd
 44:FF:BA		zte corporation
@@ -41935,6 +41937,7 @@
 8C:1F:64:4D:B0:00/36	Private
 8C:1F:64:4D:C0:00/36	BESO sp. z o.o.
 8C:1F:64:4D:D0:00/36	Griffyn Robotech Private Limited
+8C:1F:64:4D:E0:00/36	Modulair design BV
 8C:1F:64:4D:F0:00/36	Emri
 8C:1F:64:4E:00:00/36	PuS GmbH und Co. KG
 8C:1F:64:4E:30:00/36	Exi Flow Measurement Ltd
