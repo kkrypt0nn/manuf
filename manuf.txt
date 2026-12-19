@@ -23566,6 +23566,7 @@
 2C:D1:41:F0:00:00/28	Private
 2C:D1:C6		Murata Manufacturing Co., Ltd.
 2C:D1:DA		Keysight Technologies, Inc.
+2C:D2:6A		Rittal North America, LLC
 2C:D2:6B		Fn-Link Technology Limited
 2C:D2:E3		Guangzhou Aoshi Electronic Co.,Ltd
 2C:D2:E7		Nokia Corporation
@@ -39851,6 +39852,7 @@
 80:FB:F1		Freescale Semiconductor (China) Ltd.
 80:FD:7A		BLU Products Inc
 80:FD:7B		BLU Products Inc
+80:FD:EB		Shanghai Freedom-chips Microelectronics Co.,Ltd
 80:FF:60		Huawei Technologies Co.,Ltd
 80:FF:A8		Unidis
 84:00:2D		Pegatron Corporation
@@ -50028,6 +50030,7 @@ B8:2A:72		Dell Inc.
 B8:2A:A9		Apple, Inc.
 B8:2A:DC		EFR Europäische Funk-Rundsteuerung GmbH
 B8:2B:68		Huawei Device Co., Ltd.
+B8:2C:33		Sllink
 B8:2C:A0		Resideo
 B8:2D:28		AMPAK Technology,Inc.
 B8:2F:CB		CMS Electracom
@@ -55038,6 +55041,7 @@ DC:38:E1		Juniper Networks
 DC:39:18		IEEE Registration Authority
 DC:39:18:10:00:00/28	Spectrum Camera Solutions
 DC:39:18:20:00:00/28	Chamsys Ltd
+DC:39:18:40:00:00/28	Debix Technology Inc
 DC:39:18:90:00:00/28	Hexing Electrical Co.,Ltd.
 DC:39:18:C0:00:00/28	Yancheng Ruisuan Electronic Technology Co.,Ltd.
 DC:39:6F		AVM Audiovisuelles Marketing und Computersysteme GmbH
@@ -55203,6 +55207,7 @@ DC:87:CB		Beijing Perfectek Technologies Co., Ltd.
 DC:87:F8		Samsung Electronics Co.,Ltd
 DC:88:A1		Itel Mobile Limited
 DC:89:83		Samsung Electronics Co.,Ltd
+DC:8A:43		EFM Networks
 DC:8B:28		Intel Corporate
 DC:8C:1B		vivo Mobile Communication Co., Ltd.
 DC:8C:37		Cisco Systems, Inc
