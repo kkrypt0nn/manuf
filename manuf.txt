@@ -50318,6 +50318,7 @@ B8:CB:29		Dell Inc.
 B8:CB:93		Ic Boss.Com Tech Inc
 B8:CC:38		Shenzhen Yinwang Intelligent Technologies Co., Ltd.
 B8:CC:5F		Shenzhen iComm Semiconductor CO.,LTD
+B8:CC:CC		Shanghai Xinjingwei Intelligent Technology Co., Ltd.
 B8:CD:2B		eero inc.
 B8:CD:58		Shenzhen SuperElectron Technology Co.,Ltd.
 B8:CD:93		Penetek, Inc
