@@ -10496,6 +10496,7 @@
 00:36:FE		SuperVision
 00:37:6D		Murata Manufacturing Co., Ltd.
 00:37:B7		Sagemcom Broadband SAS
+00:37:CC		AltoBeam Inc.
 00:38:DF		Cisco Systems, Inc
 00:39:69		Air-Weigh Incorporated
 00:3A:7D		Cisco Systems, Inc
@@ -16784,6 +16785,7 @@
 00:CC:3F		Universal Electronics, Inc.
 00:CC:FC		Cisco Systems, Inc
 00:CD:90		MAS Elektronik AG
+00:CD:E5		Juniper Networks
 00:CD:FE		Apple, Inc.
 00:CE:30		Express LUCK Industrial Ltd.
 00:CE:39		MeLE Technologies(Shenzhen)Co.,Ltd.
@@ -18955,6 +18957,7 @@
 0C:75:6C		Anaren Microwave, Inc.
 0C:75:BD		Cisco Systems, Inc
 0C:75:D2		Hangzhou Hikvision Digital Technology Co.,Ltd.
+0C:77:18		AltoBeam Inc.
 0C:77:1A		Apple, Inc.
 0C:79:55		Hui Zhou Gaoshengda Technology Co.,LTD
 0C:7A:15		Intel Corporate
@@ -23272,6 +23275,7 @@
 2C:4D:DE		Tecno Mobile Limited
 2C:4E:7D		Chunghua Intelligent Network Equipment Inc.
 2C:4F:52		Cisco Systems, Inc
+2C:4F:8B		Gn A/S
 2C:50:89		Shenzhen Kaixuan Visual Technology Co.,Limited
 2C:52:AF		Huawei Technologies Co.,Ltd
 2C:53:2B		TCT mobile ltd
@@ -24338,6 +24342,7 @@
 34:3D:C4		Buffalo.Inc
 34:3E:25		Ohsung
 34:3E:A4		Ring LLC
+34:40:86		Silicon Laboratories
 34:40:B5		Ibm
 34:41:5D		Intel Corporate
 34:41:A8		ER-Telecom
@@ -25197,6 +25202,7 @@
 38:B1:9E:C0:00:00/28	Gesellschaft industrieller Technologien
 38:B1:9E:D0:00:00/28	Dallas Delta Corporation
 38:B1:9E:E0:00:00/28	ShenZhen ShuaiXian Electronic Equipment Co.Ltd
+38:B1:B6		Shanghai Yuxun Network Technology Co., Ltd.
 38:B1:DB		Hon Hai Precision Ind. Co.,Ltd.
 38:B3:F7		Huawei Device Co., Ltd.
 38:B4:D3		BSH Hausgeräte GmbH
@@ -28179,6 +28185,7 @@
 4C:56:DF		Targus US LLC
 4C:57:39		Samsung Electronics Co.,Ltd
 4C:57:CA		Apple, Inc.
+4C:58:03		NXP Semiconductors Taiwan Ltd.
 4C:5A:40		Cig Shanghai Co Ltd
 4C:5B:B3		Silicon Laboratories
 4C:5C:DF		Itel Mobile Limited
@@ -29907,6 +29914,7 @@
 58:69:F9		Fusion Transactive Ltd.
 58:6A:B1		Hangzhou H3C Technologies Co., Limited
 58:6B:14		Apple, Inc.
+58:6B:45		Silicon Laboratories
 58:6C:25		Intel Corporate
 58:6D:0C		Hewlett Packard Enterprise
 58:6D:67		Intel Corporate
@@ -31373,6 +31381,7 @@
 64:12:25		Cisco Systems, Inc
 64:12:36		Vantiva USA LLC
 64:12:69		Commscope
+64:12:AA		Fiberhome Telecommunication Technologies Co.,LTD
 64:13:31		Bosch Car Multimedia (Wuhu) Co. Ltd.
 64:13:5A		Itectra A/S
 64:13:6C		zte corporation
@@ -38380,6 +38389,7 @@
 78:72:64:C0:00:00/28	Comcast-SRL
 78:72:64:D0:00:00/28	QT systems ab
 78:72:64:E0:00:00/28	Heltec Automation
+78:73:6B		NXP Semiconductors Taiwan Ltd.
 78:74:62		Intel Corporate
 78:75:3E		Apple, Inc.
 78:76:89		eero inc.
@@ -42135,6 +42145,7 @@
 8C:1F:64:5B:D0:00/36	MPT-Service project
 8C:1F:64:5B:E0:00/36	Benchmark Electronics BV
 8C:1F:64:5B:F0:00/36	SUS Corporation
+8C:1F:64:5C:10:00/36	CreevX
 8C:1F:64:5C:30:00/36	R3Vox Ltd
 8C:1F:64:5C:40:00/36	Cooltera Limited
 8C:1F:64:5C:50:00/36	Active Research Limited
@@ -42216,6 +42227,7 @@
 8C:1F:64:62:50:00/36	Stresstech OY
 8C:1F:64:62:60:00/36	Csiro
 8C:1F:64:62:70:00/36	ibg Prüfcomputer GmbH
+8C:1F:64:62:A0:00/36	Mistral Solutions Pvt Ltd
 8C:1F:64:62:C0:00/36	Hangzhou EasyXR Advanced Technology Co., Ltd.
 8C:1F:64:62:D0:00/36	Embeddded Plus Plus
 8C:1F:64:62:E0:00/36	ViewSonic Corp
@@ -42592,6 +42604,7 @@
 8C:1F:64:81:40:00/36	Dti Srl
 8C:1F:64:81:60:00/36	PalmSens BV
 8C:1F:64:81:70:00/36	nke marine electronics
+8C:1F:64:81:80:00/36	Carestream Dental LLC
 8C:1F:64:81:90:00/36	Warecube, Inc.
 8C:1F:64:81:A0:00/36	Gemini Electronics B.V.
 8C:1F:64:81:B0:00/36	Potter Electric Signal Co. LLC
@@ -43586,6 +43599,7 @@
 8C:1F:64:D3:F0:00/36	Schnoor Industrieelektronik GmbH
 8C:1F:64:D4:00:00/36	Breas Medical AB
 8C:1F:64:D4:20:00/36	YUYAMA MFG Co.,Ltd
+8C:1F:64:D4:30:00/36	SecuEdge network technology private limited
 8C:1F:64:D4:40:00/36	Monarch Instrument
 8C:1F:64:D4:60:00/36	End 2 End Technologies
 8C:1F:64:D4:80:00/36	Private
@@ -45876,7 +45890,7 @@
 98:41:5C		Nintendo Co.,Ltd
 98:42:46		Sol Industry Pte., Ltd
 98:42:65		Sagemcom Broadband SAS
-98:42:AB		GN Hearing A/S
+98:42:AB		Gn A/S
 98:42:F5		Apple, Inc.
 98:43:DA		Intertech
 98:43:FA		Intel Corporate
@@ -48241,7 +48255,7 @@ A8:A5:E2		MSF-Vathauer Antriebstechnik GmbH & Co KG
 A8:A6:48		Qingdao Hisense Communications Co.,Ltd.
 A8:A6:68		zte corporation
 A8:A7:95		Hon Hai Precision Ind. Co.,Ltd.
-A8:A9:13		GN Hearing A/S
+A8:A9:13		Gn A/S
 A8:AA:7C		Huawei Device Co., Ltd.
 A8:AB:18		Tuya Smart Inc.
 A8:AB:B5		Apple, Inc.
@@ -49683,6 +49697,7 @@ B4:6E:10		vivo Mobile Communication Co., Ltd.
 B4:6F:2D		Wahoo Fitness
 B4:6F:78		Accton Technology Corporation
 B4:70:64		Samsung Electronics Co.,Ltd
+B4:71:7E		Hangzhou Hikvision Digital Technology Co.,Ltd.
 B4:72:D4		zte corporation
 B4:73:56		Hangzhou Treebear Networking Co., Ltd.
 B4:74:43		Samsung Electronics Co.,Ltd
@@ -53008,7 +53023,7 @@ CC:87:4A		Nokia
 CC:88:26		LG Innotek
 CC:88:C7		Hewlett Packard Enterprise
 CC:89:5E		Huawei Technologies Co.,Ltd
-CC:89:6C		GN Hearing A/S
+CC:89:6C		Gn A/S
 CC:89:FD		Nokia Corporation
 CC:8A:84		Huawei Device Co., Ltd.
 CC:8C:17		Itel Mobile Limited
@@ -55043,11 +55058,15 @@ DC:37:57		Integrated Device Technology (Malaysia) Sdn. Bhd.
 DC:37:D2		Hunan HKT Electronic Technology Co., Ltd
 DC:38:E1		Juniper Networks
 DC:39:18		IEEE Registration Authority
+DC:39:18:00:00:00/28	Wuhan Envove Information Technology Co.,Ltd
 DC:39:18:10:00:00/28	Spectrum Camera Solutions
 DC:39:18:20:00:00/28	Chamsys Ltd
+DC:39:18:30:00:00/28	astTECS Communications Private Limited
 DC:39:18:40:00:00/28	Debix Technology Inc
 DC:39:18:50:00:00/28	Tikmany Telesystems Pvt Ltd
+DC:39:18:70:00:00/28	CoolPoint Co., Ltd.
 DC:39:18:90:00:00/28	Hexing Electrical Co.,Ltd.
+DC:39:18:A0:00:00/28	Versa Controls Measurement Technologies Private Limited
 DC:39:18:C0:00:00/28	Yancheng Ruisuan Electronic Technology Co.,Ltd.
 DC:39:6F		AVM Audiovisuelles Marketing und Computersysteme GmbH
 DC:39:79		Cisco Systems, Inc
@@ -55086,6 +55105,7 @@ DC:45:17		Commscope
 DC:45:46		Intel Corporate
 DC:45:B8		Apple, Inc.
 DC:46:28		Intel Corporate
+DC:47:C8		Fiberhome Telecommunication Technologies Co.,LTD
 DC:48:B2		Baraja Pty. Ltd.
 DC:49:65		DASAN Newtork Solutions
 DC:49:C9		Casco Signal Ltd
@@ -55388,6 +55408,7 @@ DC:E5:33:E0:00:00/28	Giant Power Technology Biomedical Corporation
 DC:E5:41		Apple, Inc.
 DC:E5:5B		Google, Inc.
 DC:E5:78		Experimental Factory of Scientific Engineering and Special Design Department
+DC:E5:80		Juniper Networks
 DC:E5:D8		zte corporation
 DC:E6:50		Extreme Networks, Inc.
 DC:E7:1C		AUG Elektronik GmbH
@@ -58809,6 +58830,7 @@ F8:6F:B0		Tp-Link Technologies Co.,Ltd.
 F8:6F:C1		Apple, Inc.
 F8:6F:DE		Shenzhen Goodix Technology Co.,Ltd.
 F8:71:0C		Xiaomi Communications Co Ltd
+F8:71:6A		Fiberhome Telecommunication Technologies Co.,LTD
 F8:71:A6		Apple, Inc.
 F8:71:FE		The Goldman Sachs Group, Inc.
 F8:72:EA		Cisco Systems, Inc
