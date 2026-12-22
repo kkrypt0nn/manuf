@@ -16102,6 +16102,7 @@
 00:92:FA		Shenzhen Wisky Technology Co.,Ltd
 00:93:37		Intel Corporate
 00:93:63		Uni-Link Technology Co., Ltd.
+00:93:A2		Maritime Infrastructure Partners
 00:94:A1		F5 Inc.
 00:94:EC		Huawei Device Co., Ltd.
 00:95:69		LSD Science and Technology Co.,Ltd.
@@ -19675,6 +19676,7 @@
 10:A9:32		Beijing Cyber Cloud Technology Co. ,Ltd.
 10:AB:C9		Samsung Electronics Co.,Ltd
 10:AC:64		Huawei Technologies Co.,Ltd
+10:AC:A5		Jiangxi Risound Electronics Co.,LTD
 10:AE:60		Amazon Technologies Inc.
 10:AE:A5		Duskrise inc.
 10:AF:78		Shenzhen ATUE Technology Co., Ltd
@@ -21639,6 +21641,7 @@
 20:3D:66		Commscope
 20:3D:B2		Huawei Technologies Co.,Ltd
 20:3D:BD		LG Innotek
+20:3F:11		eero inc.
 20:40:05		feno GmbH
 20:40:6A		AMPAK Technology,Inc.
 20:41:5A		Smarteh d.o.o.
@@ -22562,6 +22565,7 @@
 28:1D:21		In One Smart Technology(H,K,)Limited
 28:1D:AA		ASTI India Private Limited
 28:1D:FB		Huawei Technologies Co.,Ltd
+28:1E:6F		EM Microelectronic
 28:1F:81		SOXAI Inc.
 28:22:1E		Huawei Technologies Co.,Ltd
 28:22:46		Beijing Sinoix Communication Co., LTD
@@ -27023,6 +27027,7 @@
 44:20:63		AUMOVIO Germany GmbH
 44:22:7C		Huawei Technologies Co.,Ltd
 44:22:95		China Mobile Iot Limited company
+44:22:AA		Nokia
 44:22:BE		rescuetrack GmbH
 44:22:F1		S.Fac, Inc
 44:23:7C		Beijing Xiaomi Mobile Software Co., Ltd
@@ -37453,6 +37458,7 @@
 70:EC:E4		Apple, Inc.
 70:ED:FA		imperix Ltd
 70:EE:50		Netatmo
+70:EE:86		eero inc.
 70:EE:A3		Eoptolink Technology Inc. Ltd,
 70:EF:00		Apple, Inc.
 70:F0:87		Apple, Inc.
@@ -41055,6 +41061,7 @@
 8C:1F:64:00:C0:00/36	Guan Show Technologe Co., Ltd.
 8C:1F:64:00:D0:00/36	T4I Sp. z o.o.
 8C:1F:64:00:E0:00/36	Hamayan Technology
+8C:1F:64:00:F0:00/36	Trust Marketing
 8C:1F:64:01:10:00/36	DEUTA-WERKE GmbH
 8C:1F:64:01:40:00/36	Cristal Controles Ltee
 8C:1F:64:01:60:00/36	Signtel Communications Pvt Ltd
@@ -41454,6 +41461,7 @@
 8C:1F:64:22:80:00/36	Shenzhen Chuanxin Micro Technology Co., Ltd
 8C:1F:64:22:D0:00/36	Kaysons Electricals Private Limited
 8C:1F:64:22:E0:00/36	Jide Car Rastreamento e Monitoramento LTDA
+8C:1F:64:22:F0:00/36	Beijing Boolean Intelligence Technology Co., Ltd
 8C:1F:64:23:10:00/36	Shenzhen zhushida Technology lnformation Co.,Ltd
 8C:1F:64:23:20:00/36	Monnit Corporation
 8C:1F:64:23:30:00/36	Tcl Operations Polska Sp. Z O.O.
@@ -51611,6 +51619,7 @@ C4:36:C0		Buffalo.Inc
 C4:36:DA		Rusteletech Ltd.
 C4:37:72		Virtuozzo International GmbH
 C4:38:75		Sonos, Inc.
+C4:38:84		Nokia
 C4:38:D3		Tagatec Co.,Ltd
 C4:39:3A		SMC Networks Inc
 C4:39:60		GD Midea Air-Conditioning Equipment Co.,Ltd.
@@ -55643,6 +55652,7 @@ E0:50:8B		Zhejiang Dahua Technology Co., Ltd.
 E0:51:24		NXP Semiconductors
 E0:51:63		Arcadyan Corporation
 E0:51:D8		China Dragon Technology Limited
+E0:52:2E		EM Microelectronic
 E0:55:3D		Cisco Meraki
 E0:55:97		Emergent Vision Technologies Inc.
 E0:56:89		Lootom Telcovideo Network (Wuxi) Co Ltd
