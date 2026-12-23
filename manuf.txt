@@ -22621,6 +22621,7 @@
 28:34:FF		Apple, Inc.
 28:35:3A		Huawei Technologies Co.,Ltd
 28:35:45		Shenzhen Chuangwei-Rgb Electronics Co.,Ltd
+28:36:02		Terasys Co., Ltd.
 28:36:13		IEEE Registration Authority
 28:36:13:00:00:00/28	Shandong SIASUN Industrial Software Research Institute Co., Ltd
 28:36:13:10:00:00/28	Hi-p (Suzhou) Electronics Co,Ltd
@@ -23455,7 +23456,7 @@
 2C:9E:EC		Jabil Circuit Penang
 2C:9E:FC		Canon Inc.
 2C:9F:FB		WNC Corporation
-2C:A0:2F		Veroguard Systems Pty Ltd
+2C:A0:2F		Keyek, Incorporated
 2C:A0:42		Huawei Device Co., Ltd.
 2C:A1:57		acromate, Inc.
 2C:A1:7D		Commscope
@@ -29142,6 +29143,7 @@
 50:E9:DF		Quectel Wireless Solutions Co.,Ltd.
 50:EA:D6		Apple, Inc.
 50:EB:1A		Brocade Communications Systems LLC
+50:EB:40		Amd
 50:EB:71		Intel Corporate
 50:EB:F6		ASUSTek COMPUTER INC.
 50:EC:50		Beijing Xiaomi Mobile Software Co., Ltd
@@ -33225,6 +33227,7 @@
 70:93:83		Intelligent Optical Network High Tech CO.,LTD.
 70:93:C1		eero inc.
 70:93:F8		Space Monkey, Inc.
+70:95:A7		Zhanwang
 70:96:20		Hewlett Packard Enterprise
 70:96:84		Apple, Inc.
 70:97:41		Arcadyan Corporation
@@ -41058,6 +41061,7 @@
 8C:1F:64:00:70:00/36	Intown Co., Ltd.
 8C:1F:64:00:90:00/36	Converging Systems Inc.
 8C:1F:64:00:A0:00/36	TaskUnite Inc. (dba AMPAworks)
+8C:1F:64:00:B0:00/36	Optaric Inc
 8C:1F:64:00:C0:00/36	Guan Show Technologe Co., Ltd.
 8C:1F:64:00:D0:00/36	T4I Sp. z o.o.
 8C:1F:64:00:E0:00/36	Hamayan Technology
@@ -41318,6 +41322,7 @@
 8C:1F:64:15:C0:00/36	Tron Future Tech Inc.
 8C:1F:64:15:D0:00/36	Nhoa Energy Srl
 8C:1F:64:15:E0:00/36	Dynomotion, Inc
+8C:1F:64:15:F0:00/36	COBB Tuning Products, LLC
 8C:1F:64:16:20:00/36	Texas Space Communications, Inc
 8C:1F:64:16:40:00/36	Revo - Tec GmbH
 8C:1F:64:16:60:00/36	Hikari Alphax Inc.
@@ -42129,7 +42134,7 @@
 8C:1F:64:5A:10:00/36	Breas Medical AB
 8C:1F:64:5A:20:00/36	CMI, Inc.
 8C:1F:64:5A:40:00/36	Dave Srl
-8C:1F:64:5A:50:00/36	Condor Elektronik Scharco GmbH
+8C:1F:64:5A:50:00/36	Scharco Elektronik GmbH
 8C:1F:64:5A:60:00/36	Kinney Industries, Inc
 8C:1F:64:5A:70:00/36	Rch Spa
 8C:1F:64:5A:80:00/36	Versabyte Data Systems Pvt Ltd
@@ -42989,6 +42994,7 @@
 8C:1F:64:A1:40:00/36	Uplusit
 8C:1F:64:A1:50:00/36	See All AI Inc.
 8C:1F:64:A1:70:00/36	Pneumax Spa
+8C:1F:64:A1:80:00/36	Sunrich Technology Limited
 8C:1F:64:A1:90:00/36	Power Electronics Espana, S.L.
 8C:1F:64:A1:B0:00/36	Zilica Limited
 8C:1F:64:A1:C0:00/36	manageon
@@ -43817,6 +43823,7 @@
 8C:1F:64:E6:60:00/36	Enless Wireless
 8C:1F:64:E6:80:00/36	LHA Systems (Pty) Ltd
 8C:1F:64:E6:90:00/36	FullohmKD
+8C:1F:64:E6:A0:00/36	Boutronic
 8C:1F:64:E6:B0:00/36	Terratel Technology s.r.o.
 8C:1F:64:E6:C0:00/36	Fuse Energy
 8C:1F:64:E6:E0:00/36	Human Dgm. Co., Ltd.
@@ -45012,7 +45019,7 @@
 90:AD:F7		vivo Mobile Communication Co., Ltd.
 90:AD:FC		Telechips, Inc.
 90:AE:1B		Tp-Link Technologies Co.,Ltd.
-90:AF:59		Choice IT Global LLC
+90:AF:59		DataLight Optics
 90:AF:D1		netKTI Co., Ltd
 90:B0:21		Intel Corporate
 90:B0:ED		Apple, Inc.
@@ -53877,6 +53884,7 @@ D0:DA:D7		Apple, Inc.
 D0:DB:32		Nokia Corporation
 D0:DB:B7		Casa Systems
 D0:DC:2C		Cisco Systems, Inc
+D0:DC:38		Nintendo Co.,Ltd
 D0:DD:49		Juniper Networks
 D0:DD:7C		zte corporation
 D0:DF:9A		Liteon Technology Corporation
@@ -55073,10 +55081,14 @@ DC:39:18:20:00:00/28	Chamsys Ltd
 DC:39:18:30:00:00/28	astTECS Communications Private Limited
 DC:39:18:40:00:00/28	Debix Technology Inc
 DC:39:18:50:00:00/28	Tikmany Telesystems Pvt Ltd
+DC:39:18:60:00:00/28	MicroView OPTO-Electronic Co., Ltd
 DC:39:18:70:00:00/28	CoolPoint Co., Ltd.
+DC:39:18:80:00:00/28	SoulWorks LLC
 DC:39:18:90:00:00/28	Hexing Electrical Co.,Ltd.
 DC:39:18:A0:00:00/28	Versa Controls Measurement Technologies Private Limited
+DC:39:18:B0:00:00/28	Shenzhen Chuangwei Electronic Appliance Tech Co., Ltd.
 DC:39:18:C0:00:00/28	Yancheng Ruisuan Electronic Technology Co.,Ltd.
+DC:39:18:D0:00:00/28	IOSS GmbH
 DC:39:6F		AVM Audiovisuelles Marketing und Computersysteme GmbH
 DC:39:79		Cisco Systems, Inc
 DC:39:FD		Extreme Networks, Inc.
