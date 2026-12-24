@@ -19900,6 +19900,7 @@
 14:1B:A0		Apple, Inc.
 14:1B:BD		Volex Inc.
 14:1B:F0		Intellimedia Systems Ltd
+14:1D:51		OLANIX Inc.
 14:1F:78		Samsung Electronics Co.,Ltd
 14:1F:BA		IEEE Registration Authority
 14:1F:BA:00:00:00/28	Shenzhen Mining Technology Co.,Ltd.
@@ -20492,6 +20493,7 @@
 18:61:C7		lemonbeat GmbH
 18:62:2C		Sagemcom Broadband SAS
 18:62:E4		Texas Instruments
+18:63:52		Arista Networks
 18:64:72		Hewlett Packard Enterprise
 18:65:71		Top Victory Electronics (Taiwan) Co., Ltd.
 18:65:90		Apple, Inc.
@@ -22570,6 +22572,7 @@
 28:22:1E		Huawei Technologies Co.,Ltd
 28:22:46		Beijing Sinoix Communication Co., LTD
 28:23:73		Digita
+28:23:99		Zyxel Communications Corporation
 28:23:E2		Feitian Technologies Co., Ltd
 28:23:F5		China Mobile (Hangzhou) Information Technology Co., Ltd.
 28:24:C9		Amazon Technologies Inc.
@@ -29502,6 +29505,7 @@
 54:93:59		Shenzhen Twowing Technologies Co.,Ltd.
 54:94:78		Silvershore Technology Partners
 54:96:CB		AMPAK Technology Inc.
+54:97:29		Moz-Source,Sa
 54:99:63		Apple, Inc.
 54:9A:11		IEEE Registration Authority
 54:9A:11:00:00:00/28	Shenzhen Excera Technology Co.,Ltd.
@@ -37718,6 +37722,8 @@
 74:53:27		Commsen Co., Limited
 74:53:A8		ACL Airshop BV
 74:54:27		Shenzhen Fast Technologies Co.,Ltd
+74:54:6A:50:00:00/28	Logic S.r.l.
+74:54:6A:C0:00:00/28	Bonsai Enterprises Private Limited
 74:54:6B		hangzhou zhiyi communication co., ltd
 74:54:7D		Cisco SPVTG
 74:56:12		Commscope
@@ -40648,6 +40654,7 @@
 88:70:33		Hangzhou Silan Microelectronic Inc
 88:70:8C		Lenovo Mobile Communication Technology Ltd.
 88:70:EF		SC Professional Trading Co., Ltd.
+88:71:70		Arista Networks
 88:71:B1		Commscope
 88:71:E5		Amazon Technologies Inc.
 88:73:84		Toshiba
@@ -40945,6 +40952,7 @@
 8A:D2:0F		Pro Optix AB
 8A:D8:5E		GigaIO Networks, Inc.
 8A:DA:26		Eleven Inc.
+8A:DC:7A		Nippon Seiki Co.,Ltd.
 8A:FB:16		TeraByte, Inc.
 8C:00:6D		Apple, Inc.
 8C:01:9D		Arista Networks
@@ -41902,6 +41910,7 @@
 8C:1F:64:46:60:00/36	Intamsys Technology Co.Ltd
 8C:1F:64:46:A0:00/36	Pharsighted LLC
 8C:1F:64:46:B0:00/36	Persol Excel Hr Partners Co., Ltd.
+8C:1F:64:46:C0:00/36	Motsumi IOT
 8C:1F:64:46:D0:00/36	MB connect line GmbH
 8C:1F:64:46:E0:00/36	Optima Engineering INC.
 8C:1F:64:46:F0:00/36	inomatic GmbH
@@ -47838,6 +47847,7 @@ A4:C7:4B		Huawei Device Co., Ltd.
 A4:C7:88		Xiaomi Communications Co Ltd
 A4:C7:DE		Cambridge Industries(Group) Co.,Ltd.
 A4:C7:F6		Extreme Networks, Inc.
+A4:C8:92		GD Midea Air-Conditioning Equipment Co.,Ltd.
 A4:C9:39		Guangdong Oppo Mobile Telecommunications Corp.,Ltd
 A4:CA:A0		Huawei Technologies Co.,Ltd
 A4:CB:8F		Espressif Inc.
@@ -50566,6 +50576,7 @@ BC:26:C7		Cisco Systems, Inc
 BC:27:7A		Samsung Electronics Co.,Ltd
 BC:28:2C		e-Smart Systems Pvt. Ltd
 BC:28:46		NextBIT Computing Pvt. Ltd.
+BC:28:9B		Vehere Technologies
 BC:28:D6		Rowley Associates Limited
 BC:29:78		Prama Hikvision India Private Limited
 BC:2A:33		Quectel Wireless Solutions Co.,Ltd.
@@ -55089,6 +55100,7 @@ DC:39:18:A0:00:00/28	Versa Controls Measurement Technologies Private Limited
 DC:39:18:B0:00:00/28	Shenzhen Chuangwei Electronic Appliance Tech Co., Ltd.
 DC:39:18:C0:00:00/28	Yancheng Ruisuan Electronic Technology Co.,Ltd.
 DC:39:18:D0:00:00/28	IOSS GmbH
+DC:39:18:E0:00:00/28	Shanghai Quality Intelligence Technology Co., Ltd.
 DC:39:6F		AVM Audiovisuelles Marketing und Computersysteme GmbH
 DC:39:79		Cisco Systems, Inc
 DC:39:FD		Extreme Networks, Inc.
