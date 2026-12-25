@@ -37722,6 +37722,7 @@
 74:53:27		Commsen Co., Limited
 74:53:A8		ACL Airshop BV
 74:54:27		Shenzhen Fast Technologies Co.,Ltd
+74:54:6A		IEEE Registration Authority
 74:54:6A:50:00:00/28	Logic S.r.l.
 74:54:6A:C0:00:00/28	Bonsai Enterprises Private Limited
 74:54:6B		hangzhou zhiyi communication co., ltd
