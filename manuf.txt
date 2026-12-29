@@ -23901,6 +23901,7 @@
 30:57:8E		eero inc.
 30:57:AC		Irlab Ltd.
 30:58:90		Frontier Silicon Ltd
+30:58:AD		Kowin Technology Co., Ltd
 30:58:EB		zte corporation
 30:59:5B		streamnow AG
 30:59:B7		Microsoft
@@ -30042,6 +30043,7 @@
 58:9A:3E		Amazon Technologies Inc.
 58:9B:0B		Shineway Technologies, Inc.
 58:9B:4A		DWnet Technologies(Suzhou) Corporation
+58:9B:74		Bouffalo Lab AIoT (Nanjing) Co.,Ltd.
 58:9B:F7		Hefei Radio Communication Technology Co., Ltd
 58:9C:FC		FreeBSD Foundation
 58:9D:44		Raycon
@@ -31720,6 +31722,7 @@
 64:B9:E8		Apple, Inc.
 64:BA:A4		zte corporation
 64:BA:BD		SDJ Technologies, Inc.
+64:BA:C8		Southchip Semiconductor Technology (Shanghai) Co., Ltd.
 64:BB:1E		Earda Technologies co Ltd
 64:BB:8F		NUU, Inc.
 64:BC:0C		LG Electronics (Mobile Communications)
@@ -37731,7 +37734,9 @@
 74:54:6A:20:00:00/28	Pontual.com LTDA
 74:54:6A:30:00:00/28	Meigao Innovation Technology (Shenzhen) Co., Ltd
 74:54:6A:50:00:00/28	Logic S.r.l.
+74:54:6A:60:00:00/28	LLP "QR Systems"
 74:54:6A:70:00:00/28	Shanghai Hengnan Intelligent Technology Co., Ltd.
+74:54:6A:90:00:00/28	Xi'an Pinying Wujie Software Technology CO., Ltd
 74:54:6A:A0:00:00/28	Flextroincs International (Taiwain Ltd
 74:54:6A:C0:00:00/28	Bonsai Enterprises Private Limited
 74:54:6B		hangzhou zhiyi communication co., ltd
@@ -38219,6 +38224,7 @@
 78:25:99		Huawei Device Co., Ltd.
 78:25:AD		Samsung Electronics Co.,Ltd
 78:26:A6		zte corporation
+78:28:1F		Zhejiang Vming Semiconductor Co.,Ltd
 78:28:CA		Sonos, Inc.
 78:29:AD		Ningbo Qixiang Information Technology Co., Ltd
 78:29:ED		Askey Computer Corp
@@ -40804,6 +40810,7 @@
 88:B1:E1		Mojo Networks, Inc.
 88:B2:91		Apple, Inc.
 88:B2:AB		Fiberhome Telecommunication Technologies Co.,LTD
+88:B3:2C		Panasonic Industrial Devices Slovakia s.r.o
 88:B3:62		Nokia Shanghai Bell Co., Ltd.
 88:B4:36		FUJIFILM Corporation
 88:B4:A6		Motorola Mobility LLC, a Lenovo Company
@@ -59652,6 +59659,7 @@ FC:CF:43		Huizhou City Huiyang District Meisiqi Industry Development Co,.Ltd
 FC:CF:62		IBM Corp
 FC:CF:9F		EM Microelectronic
 FC:D2:02		Realme Chongqing Mobile Telecommunications Corp.,Ltd.
+FC:D2:71		Viettel Manufacturing Corporation - One Member Limited Liability Company
 FC:D2:90		Sky Uk Limited
 FC:D2:B6		IEEE Registration Authority
 FC:D2:B6:00:00:00/28	Cg Power And Industrial Solutions Ltd
