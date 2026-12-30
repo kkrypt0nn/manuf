@@ -21031,6 +21031,7 @@
 1C:4B:D6		AzureWave Technology Inc.
 1C:4C:27		World WLAN Application Alliance
 1C:4C:48		Itel Mobile Limited
+1C:4C:E9		Meshflow
 1C:4D:66		Amazon Technologies Inc.
 1C:4D:70		Intel Corporate
 1C:4D:89		Hangzhou Huacheng Network Technology Co.,Ltd
@@ -37738,7 +37739,9 @@
 74:54:6A:70:00:00/28	Shanghai Hengnan Intelligent Technology Co., Ltd.
 74:54:6A:90:00:00/28	Xi'an Pinying Wujie Software Technology CO., Ltd
 74:54:6A:A0:00:00/28	Flextroincs International (Taiwain Ltd
+74:54:6A:B0:00:00/28	RDM Industrial Electronics Inc.
 74:54:6A:C0:00:00/28	Bonsai Enterprises Private Limited
+74:54:6A:D0:00:00/28	Wuhan Xinshu Zhilian Technology Co,. Ltd
 74:54:6B		hangzhou zhiyi communication co., ltd
 74:54:7D		Cisco SPVTG
 74:56:12		Commscope
@@ -43663,6 +43666,7 @@
 8C:1F:64:D5:B0:00/36	Local Security
 8C:1F:64:D5:D0:00/36	Genius Vision Digital Private Limited
 8C:1F:64:D5:E0:00/36	Integer.pl S.A.
+8C:1F:64:D5:F0:00/36	Digital System Integration Co., Ltd
 8C:1F:64:D6:00:00/36	Potter Electric Signal Co. LLC
 8C:1F:64:D6:10:00/36	Advent Diamond
 8C:1F:64:D6:20:00/36	Alpes recherche et développement
@@ -54269,6 +54273,7 @@ D4:83:04		Shenzhen Fast Technologies Co.,Ltd
 D4:84:09		Shenzhen Mercury Communication Technologies Co.,Ltd.
 D4:84:57		GD Midea Air-Conditioning Equipment Co.,Ltd.
 D4:84:D0		Shanghai Xiaodu Technology Limited
+D4:85:62		Vantiva USA LLC
 D4:85:64		Hewlett Packard
 D4:86:60		Arcadyan Corporation
 D4:87:CC		Sivantos GmbH
@@ -55372,6 +55377,7 @@ DC:B7:AC		Hewlett Packard Enterprise
 DC:B7:FC		Alps Electric (Ireland) Ltd
 DC:B8:08		Extreme Networks, Inc.
 DC:B8:7D		Hewlett Packard Enterprise
+DC:BA:1A		Zhejiang CHINT Instrument & Meter Co., Ltd
 DC:BB:3D		Extreme Networks, Inc.
 DC:BB:96		Full Solution Telecom
 DC:BB:FA		Cisco Meraki
