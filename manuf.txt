@@ -57010,6 +57010,7 @@ EA:11:5D		Autovision Technology Inc.
 EA:1E:D0		ZIGPOS GmbH
 EA:27:01		ACCE Technology Corp.
 EA:2A:DB		University of Stuttgart
+EA:2D:31		TripArts Music
 EA:34:B4		ThinkRF Inc.
 EA:60:76		CloudSimple, Inc.
 EA:8F:96		Proficium, LLC
