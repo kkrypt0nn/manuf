@@ -21506,6 +21506,7 @@
 20:05:05		Radmax Communication Private Limited
 20:05:B6		OpenWrt
 20:05:E8		OOO InProMedia
+20:07:83		Tozed Kangwei Tech Co., Ltd
 20:08:89		zte corporation
 20:08:ED		Huawei Technologies Co.,Ltd
 20:0A:0D		IEEE Registration Authority
@@ -33281,6 +33282,7 @@
 70:AD:43		Blink by Amazon
 70:AD:54		Malvern Instruments Ltd
 70:AE:2A		Apple, Inc.
+70:AE:7A		Sichuan ZeroneStor Storage Technology Co.,Ltd.
 70:AE:D5		Apple, Inc.
 70:AF:09		Espressif Inc.
 70:AF:24		TP Vision Belgium NV
@@ -37544,6 +37546,7 @@
 74:10:E0		Broadcom Limited
 74:11:A0		Nokia
 74:11:B2		Cisco Systems, Inc
+74:12:02		shenzhen worldelite electronics co., LTD
 74:12:13		Linksys USA, Inc
 74:12:B3		Chongqing Fugui Electronics Co.,Ltd.
 74:12:BB		Fiberhome Telecommunication Technologies Co.,LTD
@@ -37731,6 +37734,7 @@
 74:53:A8		ACL Airshop BV
 74:54:27		Shenzhen Fast Technologies Co.,Ltd
 74:54:6A		IEEE Registration Authority
+74:54:6A:00:00:00/28	Andrii Co.
 74:54:6A:10:00:00/28	Shenzhen Jumping-Spider Technology Co., Ltd.
 74:54:6A:20:00:00/28	Pontual.com LTDA
 74:54:6A:30:00:00/28	Meigao Innovation Technology (Shenzhen) Co., Ltd
@@ -43682,6 +43686,7 @@
 8C:1F:64:D7:30:00/36	BRS Sistemas Eletrônicos
 8C:1F:64:D7:40:00/36	Tex Computer Srl
 8C:1F:64:D7:50:00/36	Falling Edge Technology Ltd
+8C:1F:64:D7:60:00/36	U -Mei-Dah Int'L Enterprise Co.,Ltd.
 8C:1F:64:D7:70:00/36	Private
 8C:1F:64:D7:80:00/36	Hunan Oushi Electronic Technology Co.,Ltd
 8C:1F:64:D7:B0:00/36	Global Design Solutions Korea
@@ -49048,6 +49053,7 @@ B0:28:5B		JUHUA Technology Inc.
 B0:2A:1F		Wingtech Group (HongKong）Limited
 B0:2A:43		Google, Inc.
 B0:2B:64		Cisco Systems, Inc
+B0:2B:A5		Energy Quotient
 B0:2E:BA		Earda Technologies co Ltd
 B0:2E:E0		Huawei Device Co., Ltd.
 B0:2F:20		VIM technology CO., LTD.
@@ -51130,6 +51136,7 @@ C0:2E:5F		Zyxel Communications Corporation
 C0:2E:DF		AltoBeam Inc.
 C0:2F:CD		Guangdong Oppo Mobile Telecommunications Corp.,Ltd
 C0:2F:F1		Volta Networks
+C0:31:19		Shenzhen ImagineVision Technology Limited
 C0:33:5E		Microsoft
 C0:33:79		Huawei Technologies Co.,Ltd
 C0:33:DA		Shenzhen JRUN Technologies CO., LTD
