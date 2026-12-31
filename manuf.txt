@@ -28108,6 +28108,7 @@
 4C:24:CE		Sichuan AI-Link Technology Co., Ltd.
 4C:25:78		Nokia Corporation
 4C:26:E7		Welgate Co., Ltd.
+4C:28:4C		Wistron Infocomm(Vietnam) CO,LTD
 4C:2B:3B		Huawei Device Co., Ltd.
 4C:2C:80		Beijing Skyway Technologies Co.,Ltd
 4C:2C:83		Zhejiang KaNong Network Technology Co.,Ltd.
@@ -33255,6 +33256,7 @@
 70:9C:45		Huawei Technologies Co.,Ltd
 70:9C:8F		Nero AG
 70:9C:D1		Intel Corporate
+70:9C:E6		Exolambda
 70:9E:29		Sony Interactive Entertainment Inc.
 70:9E:86		X6D Limited
 70:9F:2D		zte corporation
@@ -37738,9 +37740,11 @@
 74:54:6A:10:00:00/28	Shenzhen Jumping-Spider Technology Co., Ltd.
 74:54:6A:20:00:00/28	Pontual.com LTDA
 74:54:6A:30:00:00/28	Meigao Innovation Technology (Shenzhen) Co., Ltd
+74:54:6A:40:00:00/28	Inspinia Technology s.r.o.
 74:54:6A:50:00:00/28	Logic S.r.l.
 74:54:6A:60:00:00/28	LLP "QR Systems"
 74:54:6A:70:00:00/28	Shanghai Hengnan Intelligent Technology Co., Ltd.
+74:54:6A:80:00:00/28	Dongguan Yunjie Intelliegnt Technology Co.,Ltd.
 74:54:6A:90:00:00/28	Xi'an Pinying Wujie Software Technology CO., Ltd
 74:54:6A:A0:00:00/28	Flextroincs International (Taiwain Ltd
 74:54:6A:B0:00:00/28	RDM Industrial Electronics Inc.
@@ -40671,6 +40675,7 @@
 88:6E:DD		Micronet union Technology(Chengdu)Co., Ltd.
 88:6E:E1		Erbe Elektromedizin GmbH
 88:6E:EB		Huawei Technologies Co.,Ltd
+88:6E:F4		AplusRF Co.,Ltd
 88:6F:29		Pocketbook International SA
 88:6F:D4		Dell Inc.
 88:70:15		Apple, Inc.
@@ -44022,6 +44027,7 @@
 8C:1F:64:F3:B0:00/36	Beijing REMANG Technology Co., Ltd.
 8C:1F:64:F3:C0:00/36	Microlynx Systems Ltd
 8C:1F:64:F3:D0:00/36	Byte Lab Grupa d.o.o.
+8C:1F:64:F3:E0:00/36	Palit Microsystems Ltd. Taiwan Branch(Belize)
 8C:1F:64:F3:F0:00/36	Industrial Laser Machines, LLC
 8C:1F:64:F4:00:00/36	Dorlet Sau
 8C:1F:64:F4:10:00/36	Automatizacion Y Conectividad Sa De Cv
@@ -45312,6 +45318,7 @@
 94:18:65		Netgear
 94:18:82		Hewlett Packard Enterprise
 94:19:3A		Elvaco AB
+94:1B:62		Qingdao Haier Technology Co.Ltd
 94:1C:56		Actiontec Electronics, Inc
 94:1D:1C		TLab West Systems AB
 94:1D:D4		Google, Inc.
@@ -47296,6 +47303,7 @@ A0:BB:3E:F0:00:00/28	Private
 A0:BC:6F		Cisco Systems, Inc
 A0:BD:1D		Zhejiang Dahua Technology Co., Ltd.
 A0:BD:71		QUALCOMM Incorporated
+A0:BD:AC		Bubbl-Tek LLC
 A0:BD:CD		Sky Uk Limited
 A0:BF:50		S.C. Add-Production S.R.L.
 A0:BF:A5		Coresys
@@ -54007,6 +54015,7 @@ D4:10:90		iNFORM Systems AG
 D4:10:CF		Huanshun Network Science and Technology Co., Ltd.
 D4:11:A3		Samsung Electronics Co.,Ltd
 D4:11:D6		ShotSpotter, Inc.
+D4:12:02		Ekinops Sas
 D4:12:43		AMPAK Technology, Inc.
 D4:12:6E		Apple, Inc.
 D4:12:96		Anobit Technologies Ltd.
@@ -54306,6 +54315,7 @@ D4:91:0F		Amazon Technologies Inc.
 D4:91:AF		Electroacustica General Iberica, S.A.
 D4:92:34		NEC Corporation
 D4:92:5E		Vantiva Technologies Belgium
+D4:92:B3		Lumi United Technology Co., Ltd
 D4:92:B9		Orion Nova, S.L.
 D4:93:90		Clevo Co.
 D4:93:98		Nokia Corporation
